@@ -1,0 +1,11 @@
+{
+  "name": "care4u-practice-huddle",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test test/*.test.js"
+  }
+}

@@ -1,0 +1,2855 @@
+{
+  "cats": [
+    [
+      "Mental Health & De-escalation",
+      "Mental Health",
+      "mind",
+      "#7352ac",
+      "#efe9ff"
+    ],
+    [
+      "Substance Misuse & Harm Reduction",
+      "Harm Reduction",
+      "heart",
+      "#ae512b",
+      "#ffecdd"
+    ],
+    [
+      "Professional Boundaries & Supported Accommodation",
+      "Boundaries",
+      "house",
+      "#26689b",
+      "#e3f1ff"
+    ],
+    [
+      "Safeguarding & Adult Support & Protection",
+      "Safeguarding",
+      "shield",
+      "#137464",
+      "#daf4ea"
+    ],
+    [
+      "Lone Working & Personal Safety",
+      "Lone Working",
+      "user",
+      "#94640c",
+      "#fff1cf"
+    ],
+    [
+      "Medication & Consent",
+      "Medication",
+      "pill",
+      "#b14166",
+      "#ffe7f0"
+    ],
+    [
+      "Complaints & Listening to Concerns",
+      "Complaints",
+      "chat",
+      "#405eb2",
+      "#e6ecff"
+    ]
+  ],
+  "scenarios": [
+    {
+      "id": 0,
+      "title": "Voices through the wall",
+      "story": "On a morning visit, Jamie whispers that the neighbours are talking about him through the wall. He looks exhausted and asks you to go upstairs and make them stop. You can’t hear voices.",
+      "cat": 0,
+      "position": 0,
+      "choices": [
+        [
+          "Acknowledge how frightening it feels and ask where he would feel safer talking.",
+          "You take Jamie’s fear seriously without confirming its cause. A quieter space may help him tell you what he needs."
+        ],
+        [
+          "Offer to listen at the wall together so you can settle what’s happening.",
+          "Checking sounds supportive, but can draw you both into proving the source and leave the fear unaddressed."
+        ],
+        [
+          "Offer to speak to the neighbours without mentioning Jamie’s name.",
+          "Approaching them could reinforce his fears, identify him or start a dispute."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Fear deserves a compassionate response even when you experience the room differently.",
+      "steps": [
+        "Ask gently about immediate safety, including whether voices are urging harm. Follow his crisis plan and seek urgent help if needed.",
+        "Record his words, what you observed, support agreed and any contacts made."
+      ],
+      "prompt": "What could we say that recognises fear without agreeing about its cause?"
+    },
+    {
+      "id": 1,
+      "title": "A letter from the landlord",
+      "story": "Leanne opens a rent arrears letter during your visit in Leith. She starts pacing, raises her voice and says, “They’re putting me out today.” Your next visit starts in ten minutes.",
+      "cat": 0,
+      "position": 1,
+      "choices": [
+        [
+          "Give her space and ask whether she wants to pause or check the date together.",
+          "This gives Leanne control over the pace and helps separate the immediate worry from the actual deadline."
+        ],
+        [
+          "Read the letter aloud straight away to reassure her about the timescale.",
+          "Accurate information matters, but she may struggle to take it in while distressed."
+        ],
+        [
+          "Take the letter to the office and arrange a call with housing for her.",
+          "Taking over without agreement risks losing trust and leaves her without her own notice."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Adapting the visit to distress can make practical tenancy support possible.",
+      "steps": [
+        "Keep a clear exit, speak slowly and agree how to check deadlines and access housing advice promptly.",
+        "Record the notice date, her words, agreed calls and who will follow up."
+      ],
+      "prompt": "How can we make space for distress when the rota is tight?"
+    },
+    {
+      "id": 2,
+      "title": "The changed visit",
+      "story": "A burst pipe means you arrive with a plumber instead of the usual worker. Euan, who uses a picture timetable, covers his ears and shouts, “Out!” The water has been isolated.",
+      "cat": 0,
+      "position": 2,
+      "choices": [
+        [
+          "Step back with the plumber and offer a picture sequence for what could happen next.",
+          "Reducing noise and using Euan’s preferred communication gives him a real say over access."
+        ],
+        [
+          "Ask the plumber to explain in detail why the repair needs doing today.",
+          "More spoken detail can add pressure when Euan is already overloaded."
+        ],
+        [
+          "Use the agreed staff key while a colleague distracts Euan by phone.",
+          "Having a key does not give blanket consent. Entering against his wishes could be frightening."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Accessible choices help Euan participate in decisions about his home.",
+      "steps": [
+        "Check for remaining hazards from a safe place. Allow processing time and agree a safe repair plan with Euan and housing.",
+        "Note the change, his exact response, communication used and repair arrangements."
+      ],
+      "prompt": "What could we prepare for unexpected changes to a visit?"
+    },
+    {
+      "id": 3,
+      "title": "“Everyone would be better off”",
+      "story": "Moira missed her usual lunch group. As you leave, she says, “Everyone would be better off without me.” She smiles and asks you to forget she said it. Her daughter is due tomorrow.",
+      "cat": 0,
+      "position": 3,
+      "choices": [
+        [
+          "Pause and ask directly about suicide, any plan, access to means and anything already taken.",
+          "Asking plainly makes it easier to disclose danger and helps you get the right help now."
+        ],
+        [
+          "Remind her how important she is to her daughter and see if her mood lifts.",
+          "Warmth can help, but reassurance alone may add guilt and leaves immediate danger unclear."
+        ],
+        [
+          "Ask the evening worker to explore it because they know her better.",
+          "Waiting could leave Moira alone with an immediate risk to life."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Taking a quiet disclosure seriously helps protect life and maintain connection.",
+      "steps": [
+        "For immediate danger or suspected overdose call 999 and stay if safe. Otherwise seek prompt crisis support through her plan or NHS 24 on 111 and alert your lead.",
+        "Record her words, answers, times, advice and handover."
+      ],
+      "prompt": "What words help us ask about suicide calmly and directly?"
+    },
+    {
+      "id": 4,
+      "title": "After a break from use",
+      "story": "Ross has just returned to his flat after a spell in hospital without heroin. He says he plans to use his usual amount tonight and doesn’t want another lecture. He asks if you’ll still visit tomorrow.",
+      "cat": 1,
+      "position": 0,
+      "choices": [
+        [
+          "Confirm the visit and ask to talk about tolerance, not using alone and access to naloxone.",
+          "Keeping support open creates room to discuss increased overdose risk after a break."
+        ],
+        [
+          "Reassure him about tomorrow and leave a leaflet for when he feels ready.",
+          "A leaflet offers privacy but may miss a time-sensitive change in overdose risk."
+        ],
+        [
+          "Suggest making tomorrow’s visit conditional on speaking to his recovery worker.",
+          "Linking care to treatment could discourage honest disclosure and isolate him."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Practical overdose prevention supports safety without making care conditional.",
+      "steps": [
+        "Explain that reduced tolerance makes previous amounts dangerous. Discuss avoiding substance combinations, naloxone access and calling 999 for suspected overdose.",
+        "Record what Ross shared, advice offered and his preferred follow-up."
+      ],
+      "prompt": "How do we check naloxone access without making someone feel judged?"
+    },
+    {
+      "id": 5,
+      "title": "Breathing between pauses",
+      "story": "At a supported flat, a visitor says Aisha took opioids and is sleeping. She won’t wake to your voice or a gentle shoulder tap. Her breathing is slow, with long gaps. There’s a naloxone kit nearby.",
+      "cat": 1,
+      "position": 1,
+      "choices": [
+        [
+          "Call 999 on speaker now, start CPR for abnormal breathing and get help giving naloxone.",
+          "Unresponsiveness and abnormal breathing are an emergency. The call handler can guide CPR while help comes."
+        ],
+        [
+          "Put her on her side and count breaths for a few minutes before deciding.",
+          "The recovery position is for normal breathing. Waiting delays vital resuscitation."
+        ],
+        [
+          "Give naloxone first and call an ambulance if she doesn’t respond.",
+          "Naloxone may wear off or have limited effect. Waiting delays emergency care and CPR."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Recognising a sudden change and responding immediately can save a life.",
+      "steps": [
+        "Check scene safety. Follow 999 instructions, use an AED if available and give naloxone as directed without delaying CPR. Stay until help arrives.",
+        "After handover record breathing, response, timings, doses given if known and emergency actions."
+      ],
+      "prompt": "Where are our naloxone kits and how would we direct an ambulance to the flat?"
+    },
+    {
+      "id": 6,
+      "title": "Cutting down quickly",
+      "story": "Davie drinks daily and has decided to stop today to save his tenancy. His hands are shaking and he feels sick. He asks you to pour the remaining drink down the sink before he changes his mind.",
+      "cat": 1,
+      "position": 2,
+      "choices": [
+        [
+          "Recognise his goal and help him get urgent medical advice now about possible withdrawal.",
+          "Withdrawal can become life-threatening. Prompt assessment supports his goal safely."
+        ],
+        [
+          "Help him draw up a gradual reduction schedule based on his usual drinks.",
+          "A personalised withdrawal plan needs clinical assessment beyond this support role."
+        ],
+        [
+          "Respect his decision by disposing of the drink and checking back tonight.",
+          "Abrupt withdrawal without medical support can become dangerous before the next visit."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Supporting change includes recognising when physical symptoms need clinical care.",
+      "steps": [
+        "Seek urgent GP advice or NHS 24 on 111 now. For severe symptoms such as confusion, hallucinations or seizures call 999.",
+        "Note reported intake and timing, observed shaking, advice obtained and next contact."
+      ],
+      "prompt": "How can we support someone’s motivation while getting medical help?"
+    },
+    {
+      "id": 7,
+      "title": "A sharp in the stair",
+      "story": "On the way to Isla’s flat you spot an uncapped needle beside the communal pram store. She asks you to deal with it quietly because neighbours already blame her for visitors’ behaviour.",
+      "cat": 1,
+      "position": 3,
+      "choices": [
+        [
+          "Keep people clear from a safe distance and arrange authorised sharps collection promptly.",
+          "You reduce immediate risk without assuming the needle belongs to Isla."
+        ],
+        [
+          "Cover it with a box and add it to the housing team’s routine repair list.",
+          "A box can move and an ordinary repair request may leave a hidden hazard for days."
+        ],
+        [
+          "Use your disposable care gloves and move it into a nearby bin.",
+          "Ordinary gloves do not prevent needlestick injuries and bin users could be hurt."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Protecting neighbours does not require speculation about who left the sharp.",
+      "steps": [
+        "Use the local sharps procedure and alert the responsible service. Handle only if trained, authorised and equipped.",
+        "Record exact location, time, precautions and collection reference without attributing ownership."
+      ],
+      "prompt": "Who handles urgent sharps reports outside office hours?"
+    },
+    {
+      "id": 8,
+      "title": "A request for a loan",
+      "story": "The electricity meter is nearly empty. Calum asks to borrow £10 until Friday and says another worker helped once. He uses a powered mobility aid and the office is about to close.",
+      "cat": 2,
+      "position": 0,
+      "choices": [
+        [
+          "Explain the money boundary and help check emergency credit and urgent support now.",
+          "You address the practical risk without creating a private debt or making promises about colleagues."
+        ],
+        [
+          "Top up the meter yourself as a gift so Calum owes nothing.",
+          "A gift still creates unequal expectations and can make future visits uncomfortable."
+        ],
+        [
+          "Explain that staff cannot lend money and leave the duty number for tomorrow.",
+          "The boundary is clear but loss of power may affect mobility and safety tonight."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A professional boundary should still leave Calum with timely practical help.",
+      "steps": [
+        "Check essential equipment and immediate safety. Contact the supplier and duty lead about approved emergency options with Calum.",
+        "Record the request, meter situation, risks and arrangements for tonight."
+      ],
+      "prompt": "What approved routes could we use for emergency energy support?"
+    },
+    {
+      "id": 9,
+      "title": "A friend request",
+      "story": "After helping Erin move into supported accommodation, you receive a personal social media request. She says the staff phone changes hands and she only feels comfortable messaging you.",
+      "cat": 2,
+      "position": 1,
+      "choices": [
+        [
+          "Thank her for trusting you and agree a reliable way to use the service contact route.",
+          "You recognise her need for continuity while protecting privacy and shared responsibility."
+        ],
+        [
+          "Accept with a restricted profile and explain you won’t respond after hours.",
+          "Even limited access can expose personal information and create an expectation of private support."
+        ],
+        [
+          "Decline silently and ask another worker to handle future messages.",
+          "Privacy is protected but unexplained withdrawal could feel like rejection."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "A warm explanation can preserve trust while keeping professional limits clear.",
+      "steps": [
+        "Explore what makes the shared phone difficult and agree a contact plan, including urgent routes.",
+        "Record the request and agreed plan in line with policy, avoiding unrelated personal details."
+      ],
+      "prompt": "How could we explain a digital boundary without sounding dismissive?"
+    },
+    {
+      "id": 10,
+      "title": "Who can stay over?",
+      "story": "Finlay rents his own flat in a supported block. A neighbour complains that his partner stays most nights. Finlay says the partner helps with panic attacks and asks whether staff will make them leave.",
+      "cat": 2,
+      "position": 2,
+      "choices": [
+        [
+          "Speak privately with Finlay about his wishes and safety and check the actual tenancy terms with him.",
+          "You distinguish a neighbour’s concern from evidence of a breach and respect control over his home."
+        ],
+        [
+          "Ask his partner to stay elsewhere until the manager reviews the complaint.",
+          "A temporary ban may still exceed your authority and remove valued support."
+        ],
+        [
+          "Tell the neighbour that the overnight stays help Finlay manage his health.",
+          "Explaining may reduce friction but discloses private health information without permission."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Support arrangements should respect privacy and the adult’s own home.",
+      "steps": [
+        "Listen to specific concerns without sharing personal details. Agree any housing advice or safety follow-up with Finlay.",
+        "Record reported issues separately from observations, his views and actions agreed."
+      ],
+      "prompt": "How do we distinguish tenancy conditions from staff preferences?"
+    },
+    {
+      "id": 11,
+      "title": "Keeping a spare key",
+      "story": "Mags has twice locked herself out since moving. She asks you to keep a spare on your own keyring because she finds the formal key safe hard to use. She has a late appointment tonight.",
+      "cat": 2,
+      "position": 3,
+      "choices": [
+        [
+          "Discuss an approved accessible key arrangement and agree a backup for tonight with the duty lead.",
+          "You solve the access problem while keeping control of keys transparent."
+        ],
+        [
+          "Take the spare just for tonight and return it at your next shift.",
+          "An unlogged key creates a security risk and may be unavailable when needed."
+        ],
+        [
+          "Rehearse the key safe once more and leave the arrangement unchanged.",
+          "Practice might help, but it leaves no alternative if the mechanism is physically inaccessible."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Mags needs a genuine say in an access system she can use.",
+      "steps": [
+        "Ask what part is difficult and test an agreed alternative together. Keep any key transfer within policy.",
+        "Record access barriers, her preferences, the backup plan and review date. Never put codes in general notes."
+      ],
+      "prompt": "What accessible alternatives can our service arrange for key management?"
+    },
+    {
+      "id": 12,
+      "title": "The missing bank card",
+      "story": "Nadia’s fridge is empty again. She says her nephew keeps her card “to help with shopping” and gets angry when she asks for it. She begs you not to tell anyone because he’s her only visitor.",
+      "cat": 3,
+      "position": 0,
+      "choices": [
+        [
+          "Listen privately, explain the limits of confidentiality and check safety and food needs before reporting promptly.",
+          "Nadia can say what she fears and what she wants while you act on possible financial harm."
+        ],
+        [
+          "Ask her nephew for receipts on his next visit to clear up the misunderstanding.",
+          "Confrontation could increase pressure on Nadia and compromise a protection enquiry."
+        ],
+        [
+          "Arrange a food parcel and agree to keep the card issue between you for now.",
+          "Food matters, but secrecy can leave the underlying harm unchecked."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Protection includes meeting immediate needs and taking possible coercion seriously.",
+      "steps": [
+        "Ask what would feel safe. Follow Adult Support and Protection procedures promptly, including the local council referral route. Call 999 for immediate danger.",
+        "Record Nadia’s words, food observed, wishes, safety measures and who received the concern."
+      ],
+      "prompt": "How can we explain information sharing when someone fears losing their only visitor?"
+    },
+    {
+      "id": 13,
+      "title": "A disclosure during care",
+      "story": "While helping with a sleeve you notice bruising on Peter’s upper arm. He says a relief worker gripped him hard yesterday, then adds, “Maybe I was just slow.” That worker is due back tonight.",
+      "cat": 3,
+      "position": 1,
+      "choices": [
+        [
+          "Pause, check pain and safety, listen and raise the concern immediately through protection procedures.",
+          "This prioritises Peter’s care and gives time to address tonight’s visit without investigating it yourself."
+        ],
+        [
+          "Ask Peter to demonstrate exactly how he was held so your report is more convincing.",
+          "Re-enactment could distress him and influence his account. Proof is not needed to raise a concern."
+        ],
+        [
+          "Contact the worker privately to hear their account before reporting.",
+          "Early confrontation could put Peter under pressure and delay protective action."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Peter deserves to be heard without blame or demands to prove what happened.",
+      "steps": [
+        "Arrange medical help as needed and escalate immediately to safeguard tonight’s care. Use the council protection route and alternative reporting route if a manager is implicated.",
+        "Record location and appearance of bruising, exact words, times and notifications separately from any interpretation."
+      ],
+      "prompt": "What would we do if the person named was leading our shift?"
+    },
+    {
+      "id": 14,
+      "title": "Visitors taking over",
+      "story": "Several unfamiliar people answer the door at Alistair’s flat. He usually welcomes you in but today stands behind them and mouths “help”. One visitor says he no longer needs staff and starts to shut the door.",
+      "cat": 3,
+      "position": 2,
+      "choices": [
+        [
+          "Withdraw to safety and call 999 about the apparent immediate danger, then alert the duty lead.",
+          "A discreet emergency response avoids challenging the group and takes Alistair’s signal seriously."
+        ],
+        [
+          "Insist on speaking to Alistair alone before leaving the landing.",
+          "Pressing for access may increase danger for both of you and expose his request for help."
+        ],
+        [
+          "Leave and text him privately to arrange a quieter visit tomorrow.",
+          "Visitors may monitor his phone and an urgent request for help could go unanswered."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "An unexpected loss of control over home access demands a prompt safety response.",
+      "steps": [
+        "Give emergency services the exact address and what you saw. Follow lone working and Adult Support and Protection reporting procedures without re-entering.",
+        "Record the signal, words spoken, times, safety actions and referral details."
+      ],
+      "prompt": "How would we alert help discreetly from a communal stair?"
+    },
+    {
+      "id": 15,
+      "title": "Behind a closed door",
+      "story": "Jean has cancelled three visits. Today she opens the door a little. You can see bags blocking most of the hall and she says the cooker no longer works. She’s afraid a report will cost her tenancy.",
+      "cat": 3,
+      "position": 3,
+      "choices": [
+        [
+          "Ask about exits, food and warmth, explain your concerns and involve her in a safety plan and prompt escalation.",
+          "You address possible self-neglect and fire risk while respecting Jean’s fear about housing."
+        ],
+        [
+          "Make a full clear-out the first condition for restarting support.",
+          "That may increase isolation and remove her control over belongings without resolving urgent risks."
+        ],
+        [
+          "Accept the cancellation and wait for Jean to ask for help with the clutter.",
+          "Respecting a refusal still leaves a duty to consider accumulating risks and share concerns appropriately."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Jean’s priorities should inform proportionate action to keep her safe at home.",
+      "steps": [
+        "Check immediate danger from a safe position and call 999 for an emergency. Raise risks promptly through your lead and local adult protection route and explore fire safety support.",
+        "Record visible obstructions, Jean’s account, offers accepted or declined and follow-up responsibility."
+      ],
+      "prompt": "What small first step might Jean be willing to choose?"
+    },
+    {
+      "id": 16,
+      "title": "A different welcome",
+      "story": "Your lone visit plan says to wait outside if unfamiliar visitors are drinking. Tonight a group is passing bottles in the hall. Stuart calls from the kitchen that he needs help getting to the toilet.",
+      "cat": 4,
+      "position": 0,
+      "choices": [
+        [
+          "Move to a safe place, contact the duty lead and arrange a prompt safe response to Stuart’s need.",
+          "Following the plan protects you while keeping a potentially urgent care need in view."
+        ],
+        [
+          "Keep your mobile on a live call to a colleague and slip through for a short visit.",
+          "A call cannot physically protect you or replace the agreed entry conditions."
+        ],
+        [
+          "Mark the visit as declined and try again after the group leaves.",
+          "Stuart asked for help. Recording a refusal could conceal unmet need and delay assistance."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Staff safety and timely personal care both matter when conditions change.",
+      "steps": [
+        "Do not enter against the safety plan. Check urgency from safety, arrange backup and call 999 if anyone is in immediate danger.",
+        "Record observed conditions, Stuart’s request, contacts, decisions and outcome."
+      ],
+      "prompt": "What safe cover is available when a planned visit cannot go ahead?"
+    },
+    {
+      "id": 17,
+      "title": "No signal in the stair",
+      "story": "Your phone loses signal in a basement flat. The lone working app hasn’t registered your arrival and a check-in is due. May is upset because the last two visits were cut short.",
+      "cat": 4,
+      "position": 1,
+      "choices": [
+        [
+          "Explain briefly, move to signal while safe and use the agreed backup check-in before continuing.",
+          "A reliable check-in keeps help available and a clear explanation can reassure May."
+        ],
+        [
+          "Finish the visit quickly and enter both times once you’re back outside.",
+          "Accurate times later cannot provide protection during the visit or prevent a missing-worker alert."
+        ],
+        [
+          "Ask May to keep an eye on you and ring the office if you’re late leaving.",
+          "This shifts staff safety responsibilities onto someone receiving care."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A backup contact plan allows safe, dependable support when technology fails.",
+      "steps": [
+        "Use the agreed fallback phone or safe location and confirm check-out arrangements with the office. Arrange alternative support if contact cannot be maintained.",
+        "Log the signal gap, actual check-in and impact on May’s visit for review."
+      ],
+      "prompt": "Where are the signal gaps on our routes and what is our fallback?"
+    },
+    {
+      "id": 18,
+      "title": "The way out",
+      "story": "Halfway through a budgeting visit, Craig stands in the doorway, shouting that you cannot leave until his payment is fixed. He has never threatened you before. Your alarm is clipped to your belt.",
+      "cat": 4,
+      "position": 2,
+      "choices": [
+        [
+          "Keep distance, use the alarm if safe and seek emergency help while looking for a safe exit.",
+          "Being prevented from leaving is a serious change in risk, even with someone you know well."
+        ],
+        [
+          "Move closer to show you are listening and ask him to sit beside you.",
+          "Closing distance can reduce your options if his distress escalates."
+        ],
+        [
+          "Stay at the table and promise to keep working until the payment arrives.",
+          "A promise outside your control can prolong an unsafe situation and increase frustration."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Recognising danger early protects both people from escalation.",
+      "steps": [
+        "Use short calm phrases, avoid pushing past and call 999 as soon as safely possible. Once safe, notify the duty lead and review future visits.",
+        "Record the exact threat, position of the exit, alarm use, time and support received."
+      ],
+      "prompt": "How can we arrange seating at the start of a visit to keep exits accessible?"
+    },
+    {
+      "id": 19,
+      "title": "The dog at the gate",
+      "story": "Rona normally shuts her dog away before personal care. Today it is loose, barking and lunging against the garden gate. She says she can’t get up to move it and has been waiting an hour.",
+      "cat": 4,
+      "position": 3,
+      "choices": [
+        [
+          "Stay outside the gate and ask about her ability to move, then arrange safe access with the duty lead.",
+          "You avoid entering danger while checking whether her difficulty moving signals a new emergency."
+        ],
+        [
+          "Ask Rona to call the dog while you walk slowly past with a treat.",
+          "A familiar dog can react unpredictably. Distraction does not provide secure separation."
+        ],
+        [
+          "Leave a voicemail for the next worker and move on to protect the rota.",
+          "This leaves a possible health change unchecked and exposes the next worker to the same hazard."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A barrier to entry calls for reassessment of both access and the person’s immediate needs.",
+      "steps": [
+        "Ask about a fall or sudden illness and call 999 for an emergency, mentioning the dog. Agree safe containment and alternative cover before entry.",
+        "Log the dog’s behaviour, Rona’s words, advice and actual care arrangements."
+      ],
+      "prompt": "How do we pass on a changed access risk before another worker arrives?"
+    },
+    {
+      "id": 20,
+      "title": "“Not those tablets”",
+      "story": "At breakfast Amira pushes away her prescribed tablets. She says they make her dizzy and she needs to be steady for a housing appointment. The medication record shows two recent refusals.",
+      "cat": 5,
+      "position": 0,
+      "choices": [
+        [
+          "Pause, listen to the dizziness concern and seek timely clinical advice with her about the missed doses.",
+          "Taking the side effect seriously supports informed choice and helps the team manage risk."
+        ],
+        [
+          "Suggest she take them now and promise to walk beside her on the way out.",
+          "Offering support is kind, but pressure can undermine consent and dizziness needs assessment."
+        ],
+        [
+          "Leave the tablets in a labelled cup for her return and tell the next shift.",
+          "An unplanned change to timing and supervision risks a missed or duplicate dose."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "An adult can refuse medication and deserves a response that takes discomfort seriously.",
+      "steps": [
+        "Respect refusal, check immediate safety and seek prompt advice from the prescriber or pharmacist under the medication plan. Escalate urgent symptoms.",
+        "Record refusal on the medication administration record, her reason, observed symptoms and advice received."
+      ],
+      "prompt": "How do we offer information without turning encouragement into pressure?"
+    },
+    {
+      "id": 21,
+      "title": "An empty blister",
+      "story": "The Tuesday morning blister is empty but the medication administration record is blank. Iain thinks the earlier worker gave him the dose but isn’t sure. You are authorised to assist and the medicine is time-sensitive.",
+      "cat": 5,
+      "position": 1,
+      "choices": [
+        [
+          "Pause the uncertain dose and immediately seek verification and clinical advice under the medication procedure.",
+          "You avoid guessing while treating any delay as potentially important."
+        ],
+        [
+          "Sign for the dose based on the empty blister and flag the uncertainty in a separate note.",
+          "A signature implies knowledge you do not have and could hide an omission."
+        ],
+        [
+          "Use Wednesday’s supply to protect today’s timing and ask the pharmacy for a replacement.",
+          "A second dose could cause harm and disrupt the rest of the pack."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Safe support requires reliable evidence of what was actually taken.",
+      "steps": [
+        "Contact the duty lead and appropriate clinician urgently, checking prior staff records in parallel. Follow clinical advice and use emergency help for serious symptoms.",
+        "Report the discrepancy, pack position, time, advice and actual action. Never sign for an unverified dose."
+      ],
+      "prompt": "How would we get urgent advice about a time-sensitive medicine on a Sunday?"
+    },
+    {
+      "id": 22,
+      "title": "A spoonful of yoghurt",
+      "story": "Morag’s son says she has started spitting out tablets. He asks you to crush them into her favourite yoghurt without telling her. Her plan contains no covert medication instructions and she struggles to find words.",
+      "cat": 5,
+      "position": 2,
+      "choices": [
+        [
+          "Decline to hide the medicine, use Morag’s communication aids and seek a clinical review of swallowing and consent.",
+          "You protect her involvement and avoid changing a medicine in a potentially unsafe way."
+        ],
+        [
+          "Ask her son to sign a note authorising the change for this visit.",
+          "A relative’s note does not establish lawful authority for covert treatment or make crushing safe."
+        ],
+        [
+          "Try the whole tablets several more times before reporting the difficulty.",
+          "Repeated attempts can feel coercive and could put her at risk if swallowing is impaired."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Communication difficulties do not remove Morag’s right to participate in treatment decisions.",
+      "steps": [
+        "Stop if swallowing is unsafe. Consult the lead, prescriber and pharmacist promptly. Covert use requires a lawful, documented multidisciplinary process under Scottish guidance.",
+        "Record Morag’s responses, what was actually taken, the request and advice sought."
+      ],
+      "prompt": "What tools could help Morag tell us what makes tablets difficult?"
+    },
+    {
+      "id": 23,
+      "title": "A request for “as required” medicine",
+      "story": "Ben asks for another dose of his as-required pain relief. The last dose time is unclear after a hospital appointment. He says the pain is worse and worries you think he’s exaggerating.",
+      "cat": 5,
+      "position": 3,
+      "choices": [
+        [
+          "Acknowledge the pain, check for urgent changes and get immediate advice while verifying the dose interval.",
+          "You take worsening pain seriously and avoid exceeding a safe dose."
+        ],
+        [
+          "Give the lowest listed dose while waiting for the hospital to call back.",
+          "Even a small dose can exceed the prescribed maximum or be too close to a hospital dose."
+        ],
+        [
+          "Offer a heat pack and leave the decision for the evening round.",
+          "Comfort matters, but worsening pain and an unclear medication history need review now."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Believing someone’s account of pain includes acting promptly and safely on it.",
+      "steps": [
+        "Check the prescribed protocol, interval and daily maximum with records and clinical advice before giving more. Call 999 for life-threatening symptoms.",
+        "Record Ben’s description, times verified, advice, any dose given and response on the appropriate records."
+      ],
+      "prompt": "How can we show that checking a dose is part of taking pain seriously?"
+    },
+    {
+      "id": 24,
+      "title": "“Please don’t make a fuss”",
+      "story": "Saira says staff keep arriving late for evening care. She’s missed meals waiting but fears a complaint will make visits awkward. She asks you to “just have a quiet word”.",
+      "cat": 6,
+      "position": 0,
+      "choices": [
+        [
+          "Thank her, check tonight’s meal arrangements and explain how to raise the concern in a way she’s comfortable with.",
+          "This addresses immediate care and gives Saira choices about follow-up without promising secrecy."
+        ],
+        [
+          "Promise to keep it off the record and speak informally to the workers involved.",
+          "An informal conversation can help, but secrecy may conceal repeated missed care."
+        ],
+        [
+          "Leave a complaints form and explain that the office needs it in writing.",
+          "Requiring a form can exclude people and delay action on an oral concern."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Accessible ways to raise concerns let people influence how their care is delivered.",
+      "steps": [
+        "Listen for the outcome she wants, explain recording and escalation duties and agree a contact time. Raise unmet care risks promptly.",
+        "Log her account, dates if known, immediate meal support and who will respond."
+      ],
+      "prompt": "How do we make it safe to complain when staff return every day?"
+    },
+    {
+      "id": 25,
+      "title": "A daughter on the phone",
+      "story": "A caller introduces herself as Douglas’s daughter. She says his bedding was soiled yesterday and wants the names of everyone who visited. Douglas has asked staff to keep his care private.",
+      "cat": 6,
+      "position": 1,
+      "choices": [
+        [
+          "Listen to her concern without confirming private details, check Douglas’s welfare and explain the complaints route.",
+          "You can receive important information and act on possible neglect while protecting confidentiality."
+        ],
+        [
+          "Confirm the visit times but leave out the workers’ names to reassure her.",
+          "Even visit times reveal information about care to someone whose authority is unverified."
+        ],
+        [
+          "Ask her to call back with Douglas before you take any details.",
+          "Consent matters for disclosure, but delaying listening could leave a care concern unaddressed."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Respecting privacy is compatible with taking a family member’s concern seriously.",
+      "steps": [
+        "Arrange a prompt welfare check, seek Douglas’s views privately and escalate possible neglect under protection procedures. Verify authority before sharing any information.",
+        "Record the caller’s account as reported, checks made and responsible follow-up person."
+      ],
+      "prompt": "What can we say to a worried relative without disclosing care details?"
+    },
+    {
+      "id": 26,
+      "title": "Words in the daily notes",
+      "story": "During a review, Chris reads “difficult and non-compliant” in his notes after declining a shower. He says the bathroom was freezing and now wants the entry deleted. The author is a close colleague.",
+      "cat": 6,
+      "position": 2,
+      "choices": [
+        [
+          "Acknowledge the impact, listen to his account and offer help to request a correction and raise a concern.",
+          "This gives Chris a voice while protecting the integrity of the care record."
+        ],
+        [
+          "Delete the wording yourself and replace it with his explanation before the next shift.",
+          "Unapproved editing can remove the audit trail and obscure how the concern arose."
+        ],
+        [
+          "Explain that your colleague probably meant the visit was difficult and suggest moving on.",
+          "Defending intent can dismiss the impact and leave stigmatising wording unchallenged."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Factual, respectful recording protects how a person is understood by future workers.",
+      "steps": [
+        "Check the heating issue. Explain the approved correction and complaint processes and agree who will update Chris.",
+        "Document his account and requested change through the approved route, preserving the original audit trail."
+      ],
+      "prompt": "How could we describe that shower visit in observable terms?"
+    },
+    {
+      "id": 27,
+      "title": "Being spoken over",
+      "story": "At a tenancy meeting, Jo uses a communication tablet. Afterwards she types “you all talked over me”. The housing officer has already circulated an action plan and the rent deadline is close.",
+      "cat": 6,
+      "position": 3,
+      "choices": [
+        [
+          "Apologise, give Jo time to explain and agree how to revisit decisions with her before the deadline.",
+          "You recognise the harm and put participation back into the decisions that affect her tenancy."
+        ],
+        [
+          "Send Jo a simplified copy and assume the plan is acceptable unless she objects.",
+          "Readable information helps, but silence is not agreement and her concern remains unresolved."
+        ],
+        [
+          "Arrange another meeting with her advocate to settle the details while Jo takes a break.",
+          "Advocacy can help when chosen by Jo. Replacing her voice repeats the original problem."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Participation requires enough time and a communication method that works for Jo.",
+      "steps": [
+        "Ask how she wants to raise the concern, offer advocacy and agree urgent housing contact with her consent. Allow time for typed replies.",
+        "Record her exact message, disputed decisions, agreed adjustments and review date."
+      ],
+      "prompt": "What meeting rule would help everyone wait for Jo’s full reply?"
+    },
+    {
+      "id": 28,
+      "title": "A crowded waiting room",
+      "story": "At a busy Edinburgh benefits office, Kerry starts breathing quickly and heads for the exit. Missing today’s appointment could affect her income. She says crowds remind her of a past assault.",
+      "cat": 0,
+      "position": 4,
+      "choices": [
+        [
+          "Offer to step outside together and ask how to protect her appointment.",
+          "She can regain control while keeping her claim in view."
+        ],
+        [
+          "Coach her through a breathing exercise in the queue.",
+          "Focusing on breathing in public may increase distress if she hasn’t chosen it."
+        ],
+        [
+          "Tell reception about the assault so they can prioritise her.",
+          "Sensitive history could be overheard and was shared without agreement."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Kerry chooses what helps and what others need to know.",
+      "steps": [
+        "Check for urgent physical symptoms and offer a quiet space or alternative appointment with consent.",
+        "Record her words, agreed adjustments and any new deadline."
+      ],
+      "prompt": "How could we ask for privacy without disclosing a person’s history?"
+    },
+    {
+      "id": 29,
+      "title": "Three nights awake",
+      "story": "Lewis usually budgets carefully. After three nights with almost no sleep he talks rapidly about opening a café and asks you to help transfer his rent money for equipment today.",
+      "cat": 0,
+      "position": 5,
+      "choices": [
+        [
+          "Explore the change, suggest pausing the purchase and seek support using his plan.",
+          "You notice a change without diagnosing Lewis or assuming he cannot decide."
+        ],
+        [
+          "Work through a business budget with him before transferring anything.",
+          "Budgeting alone may miss a significant change in mental health."
+        ],
+        [
+          "Take his bank card for safekeeping until his sleep improves.",
+          "Removing access without authority compromises his rights and financial safety."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Changes from Lewis’s usual pattern warrant a timely response.",
+      "steps": [
+        "Check immediate risks and support contact with his mental health team today. Follow financial boundaries.",
+        "Note reported sleep, observed speech, proposed spending and advice sought."
+      ],
+      "prompt": "Which changes from someone’s usual behaviour would prompt a same-day call?"
+    },
+    {
+      "id": 30,
+      "title": "When the shower stops",
+      "story": "The shower cuts out mid-wash. As you reach for a towel, Gill freezes and stares ahead. She previously asked staff to explain movements before touching her.",
+      "cat": 0,
+      "position": 6,
+      "choices": [
+        [
+          "Stop, speak gently and check responsiveness before offering the towel.",
+          "You check for illness while avoiding unexpected contact."
+        ],
+        [
+          "Talk her through the rest of the usual routine from the doorway.",
+          "A familiar script may help but you still need to establish whether she responds."
+        ],
+        [
+          "Quickly wrap her up and guide her out as usual.",
+          "Unexpected handling could compound distress or worsen an unrecognised injury."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Privacy and consent matter when a routine is interrupted.",
+      "steps": [
+        "Make the area safe. If unresponsive call 999, check breathing and follow emergency instructions. Otherwise ask before assisting.",
+        "Record the interruption, responses to voice, consent and assistance given."
+      ],
+      "prompt": "How do we protect warmth and privacy while checking responsiveness?"
+    },
+    {
+      "id": 31,
+      "title": "The anniversary",
+      "story": "On the anniversary of his partner’s death, Neil has closed the curtains and declined his usual walk. He asks you to sit quietly while he plays a favourite record. Lunch is still untouched.",
+      "cat": 0,
+      "position": 7,
+      "choices": [
+        [
+          "Offer quiet company and ask gently about food and how he’s coping.",
+          "Presence can be useful support while you check his needs."
+        ],
+        [
+          "Suggest a walk first because activity usually lifts his mood.",
+          "A familiar strategy may feel like pressure on a significant day."
+        ],
+        [
+          "Invite his walking group round to surprise him.",
+          "Unexpected visitors remove choice and may expose private grief."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Following Neil’s lead allows room for grief.",
+      "steps": [
+        "Check wellbeing and agree a manageable meal or later contact. Seek support for concerning changes.",
+        "Note his wishes, food seen, support accepted and contact agreed."
+      ],
+      "prompt": "How can we recognise significant dates without making assumptions?"
+    },
+    {
+      "id": 32,
+      "title": "A knock after dark",
+      "story": "A late change means you are visiting Farah for the first time. Through the door she says someone once claimed to be a worker to get inside. Her planned bedtime support is due.",
+      "cat": 0,
+      "position": 8,
+      "choices": [
+        [
+          "Step back and offer verification through the office number she already knows.",
+          "Independent verification gives her control over entry."
+        ],
+        [
+          "Hold your badge closer to the spyhole and repeat your name.",
+          "Identification helps, but it might not resolve her specific worry."
+        ],
+        [
+          "Use the key safe because the rota confirms your visit.",
+          "Entering over her objection may repeat a frightening experience."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Farah decides who comes into her home.",
+      "steps": [
+        "Offer a familiar worker or rearranged visit through duty staff and assess unmet needs.",
+        "Log her request, verification offered and outcome of the visit."
+      ],
+      "prompt": "How can staff changes be introduced before the doorbell rings?"
+    },
+    {
+      "id": 33,
+      "title": "A noisy handover",
+      "story": "Two workers are talking through your handover in the shared lounge. Hamish covers his head and swears when you ask about dinner. A resident asks you to challenge his language.",
+      "cat": 0,
+      "position": 9,
+      "choices": [
+        [
+          "Reduce the noise and offer Hamish a quieter way to choose dinner.",
+          "Adjusting the setting may reduce overload before discussing the impact on others."
+        ],
+        [
+          "Explain the house expectations calmly while everyone is present.",
+          "Public correction may increase embarrassment and stimulation."
+        ],
+        [
+          "Share his sensory assessment with the other residents to build understanding.",
+          "Private information is not yours to disclose to the group."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Changing the environment can restore someone’s ability to participate.",
+      "steps": [
+        "Check everyone feels safe, use agreed communication aids and move handover to a private place.",
+        "Note noise levels, observed response and what helped."
+      ],
+      "prompt": "Which parts of handover could we move away from communal spaces?"
+    },
+    {
+      "id": 34,
+      "title": "Checking the locks",
+      "story": "During evening support, Priya asks you to check the front door for the seventh time. Her agreed plan limits repeated reassurance. She says tonight feels different because she heard a bang.",
+      "cat": 0,
+      "position": 10,
+      "choices": [
+        [
+          "Ask what changed, check for a real hazard and revisit her agreed coping plan.",
+          "You take new information seriously without automatically repeating the routine."
+        ],
+        [
+          "Check every window again so she can settle before you go.",
+          "Repeated checking may prolong anxiety and undermine her chosen approach."
+        ],
+        [
+          "Refuse any further conversation about safety until morning.",
+          "A rigid response could miss a genuine threat or escalating distress."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Listening to new fears can sit alongside consistent support.",
+      "steps": [
+        "Use the plan with Priya and get urgent help for signs of danger.",
+        "Record the reported noise, checks made and her response to agreed strategies."
+      ],
+      "prompt": "How do we distinguish a new safety concern from a familiar request?"
+    },
+    {
+      "id": 35,
+      "title": "A call from the bus stop",
+      "story": "Owen phones after getting on the wrong bus. He sounds panicked, keeps apologising and says he may walk across a dual carriageway to reach the right stop. You are several miles away.",
+      "cat": 0,
+      "position": 11,
+      "choices": [
+        [
+          "Ask him to stay somewhere safe away from traffic and establish his location.",
+          "A simple immediate action takes priority over complex travel instructions."
+        ],
+        [
+          "Send a map pin for the correct stop and talk him through the route.",
+          "A map can be difficult to process in panic and doesn’t establish safety."
+        ],
+        [
+          "Ask him to cross when another pedestrian goes so he isn’t alone.",
+          "Following others across fast traffic could put him in serious danger."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Immediate physical safety matters during emotional distress.",
+      "steps": [
+        "Call 999 for imminent danger. Stay connected if possible and coordinate safe travel support with duty staff.",
+        "Log his location, stated intentions, times and confirmation of safety."
+      ],
+      "prompt": "What single question could help someone describe their location under stress?"
+    },
+    {
+      "id": 36,
+      "title": "A frightening reflection",
+      "story": "Annie suddenly points at her reflection and shouts that a stranger is in the room. Yesterday she recognised you easily. Today she cannot tell you where she is.",
+      "cat": 0,
+      "position": 12,
+      "choices": [
+        [
+          "Keep her safe, reassure her and call 999 for sudden confusion.",
+          "An abrupt change can have a serious medical cause needing emergency assessment."
+        ],
+        [
+          "Cover the mirror and try familiar photographs before deciding whether to seek help.",
+          "Reducing distress helps, but it shouldn’t delay emergency assessment."
+        ],
+        [
+          "Put her to bed and arrange a longer memory review tomorrow.",
+          "Waiting could allow a serious acute illness to worsen."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Rapid change calls for a fresh assessment even if someone has memory difficulties.",
+      "steps": [
+        "Stay if safe, use simple explanations and follow emergency advice.",
+        "Record last known usual presentation, onset, exact changes and handover."
+      ],
+      "prompt": "How can our notes help emergency crews establish what is new?"
+    },
+    {
+      "id": 37,
+      "title": "News on the television",
+      "story": "A report about a local fire leaves Iqbal shaking. He says it reminds him of leaving his old home and asks you to switch it off. His flatmate wants to hear the evacuation update.",
+      "cat": 0,
+      "position": 13,
+      "choices": [
+        [
+          "Check whether the warning affects this home and offer Iqbal a quiet place with support.",
+          "Both reassurance and current safety information matter."
+        ],
+        [
+          "Ask Iqbal to describe the memory so you can understand what triggered it.",
+          "Detailed recall can intensify distress when he is asking for relief."
+        ],
+        [
+          "Promise the fire is nowhere near them without checking the location.",
+          "False reassurance could delay necessary protective action."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "You can respond to distress without requiring someone to retell a trauma.",
+      "steps": [
+        "Follow any emergency instructions, then agree how to share essential updates privately.",
+        "Note his request, relevant alerts checked and what helped him settle."
+      ],
+      "prompt": "How could we keep shared spaces comfortable during distressing news?"
+    },
+    {
+      "id": 38,
+      "title": "The unopened post",
+      "story": "Beth has been unable to open post since a difficult benefits decision. She hands you a pile and says “just sort it”. Her hands shake when she sees a council envelope marked urgent.",
+      "cat": 0,
+      "position": 14,
+      "choices": [
+        [
+          "Agree exactly what you may open and offer to tackle one urgent letter together.",
+          "Small choices can make a daunting task manageable."
+        ],
+        [
+          "Leave the whole pile for a day when she feels calmer.",
+          "A pause may help but the urgent envelope could carry a deadline."
+        ],
+        [
+          "Photograph the contents on your own phone to deal with later.",
+          "Personal copies expose confidential financial and identity information."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Beth can choose the level of help she wants with her correspondence.",
+      "steps": [
+        "Check deadlines with permission and offer welfare rights support in an accessible format.",
+        "Record scope of consent, key dates and actions agreed without copying unnecessary details."
+      ],
+      "prompt": "What is the smallest useful step when paperwork feels overwhelming?"
+    },
+    {
+      "id": 39,
+      "title": "A hot, swollen arm",
+      "story": "Lorna shows you a painful red swelling where she injected yesterday. She feels feverish and fears being judged at hospital after a bad experience. She asks for a dressing instead.",
+      "cat": 1,
+      "position": 4,
+      "choices": [
+        [
+          "Acknowledge the previous experience and help her access urgent clinical assessment now.",
+          "Fever with swelling can indicate serious infection and practical support may make care accessible."
+        ],
+        [
+          "Offer a clean dressing and suggest a pharmacy visit later in the week.",
+          "A dressing won’t address a spreading infection and delay could be dangerous."
+        ],
+        [
+          "Try to drain the swelling using supplies from her dressing pack.",
+          "An invasive procedure could spread infection and cause injury."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Taking previous stigma seriously can help someone seek urgent care.",
+      "steps": [
+        "Seek urgent medical help now, calling 999 for severe illness, confusion or breathing difficulty. Offer accompaniment within your role.",
+        "Note visible changes, reported fever, advice and her decisions."
+      ],
+      "prompt": "How could we help someone ask for respectful treatment at reception?"
+    },
+    {
+      "id": 40,
+      "title": "A disrupted pharmacy collection",
+      "story": "After missing several supervised methadone collections, Grant finds an old take-home bottle. He asks if the label means his usual amount is still safe. His pharmacy closes soon.",
+      "cat": 1,
+      "position": 5,
+      "choices": [
+        [
+          "Help him contact the pharmacy or treatment team now before taking anything.",
+          "Tolerance can change after missed doses and restarting needs clinical advice."
+        ],
+        [
+          "Suggest he check the expiry date and read the patient leaflet.",
+          "Neither confirms what dose, if any, is appropriate today."
+        ],
+        [
+          "Recommend the old labelled amount because it was prescribed to him.",
+          "Returning to a previous dose could lead to overdose."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "A break in treatment can change medication risk.",
+      "steps": [
+        "Seek urgent clinical advice if the team is unavailable. Check for any doses already taken and call 999 for suspected overdose.",
+        "Record reported missed collections, advice source and follow-up plan."
+      ],
+      "prompt": "Which contacts could we use when a dispensing pharmacy is about to close?"
+    },
+    {
+      "id": 41,
+      "title": "A shared kit",
+      "story": "Nicola asks whether rinsing someone else’s injecting equipment would be safe. The usual equipment service has closed for the day and she says she cannot manage another long bus trip.",
+      "cat": 1,
+      "position": 6,
+      "choices": [
+        [
+          "Explain the risks of sharing and help locate accessible sterile supplies now.",
+          "Practical options reduce barriers to preventing blood-borne infection."
+        ],
+        [
+          "Give her the usual service timetable for tomorrow morning.",
+          "Useful for later, but she needs a realistic option tonight."
+        ],
+        [
+          "Reassure her that sharing with a trusted partner is low risk.",
+          "Trust cannot establish infection status or remove transmission risk."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Advice works best when it accounts for travel and opening hours.",
+      "steps": [
+        "Check local pharmacy provision and encourage new sterile equipment without sharing. Seek urgent clinical advice for recent exposure.",
+        "Record support requested, services checked and referrals agreed."
+      ],
+      "prompt": "How do we keep information about out-of-hours equipment provision current?"
+    },
+    {
+      "id": 42,
+      "title": "A friend with a spare room",
+      "story": "Alec has stopped drinking and is leaving temporary accommodation today. The only friend offering a sofa hosts drinking sessions most evenings. Alec fears sleeping outside even more than returning to drinking.",
+      "cat": 1,
+      "position": 7,
+      "choices": [
+        [
+          "Explore both risks with Alec and help contact the council homelessness service today.",
+          "A safe place to sleep and his recovery goals both matter."
+        ],
+        [
+          "Focus on strategies for declining drinks at the friend’s home.",
+          "Coping ideas may help but do not address the lack of secure accommodation."
+        ],
+        [
+          "Advise sleeping outside for a night to avoid temptation.",
+          "Exposure and isolation can carry serious immediate risks."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Alec’s housing priorities belong in his recovery planning.",
+      "steps": [
+        "Check safety for tonight, explore emergency accommodation and agree contact with recovery support.",
+        "Record housing options offered, his preferences and who will check in."
+      ],
+      "prompt": "How do we link housing and recovery support before a planned move?"
+    },
+    {
+      "id": 43,
+      "title": "A frightening rush",
+      "story": "After taking cocaine, Isla reports crushing chest pain and feels sweaty. She has had panic attacks before and asks you to sit with her until it passes because she fears police involvement.",
+      "cat": 1,
+      "position": 8,
+      "choices": [
+        [
+          "Call 999 now, explain the symptoms and stay with her if safe.",
+          "Chest pain after stimulant use could be a cardiac emergency."
+        ],
+        [
+          "Try the breathing exercise from her panic plan before calling for help.",
+          "A familiar coping strategy must not delay emergency treatment."
+        ],
+        [
+          "Drive her to hospital yourself so she can avoid an ambulance.",
+          "She may deteriorate en route without emergency care."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Potentially life-threatening symptoms need an emergency response.",
+      "steps": [
+        "Help her rest, tell the call handler what is known about substance use and follow instructions.",
+        "Record symptom onset, her account, call time and handover."
+      ],
+      "prompt": "What could we say when fear of consequences delays a call for help?"
+    },
+    {
+      "id": 44,
+      "title": "A return to drinking",
+      "story": "Martin tells you he drank at a wedding after six months without alcohol. He wants to cancel tomorrow’s recovery appointment because he thinks he has let the worker down.",
+      "cat": 1,
+      "position": 9,
+      "choices": [
+        [
+          "Thank him for telling you, check current safety and explore keeping the appointment.",
+          "A non-judgemental response can keep support available when shame is strongest."
+        ],
+        [
+          "Reassure him it was only one evening and change the subject.",
+          "Minimising the event may close off discussion of what worries him."
+        ],
+        [
+          "Tell his recovery group about the lapse so members can rally round.",
+          "Sharing private information without permission could undermine trust."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "A difficult evening does not erase the work Martin has done.",
+      "steps": [
+        "Ask what he wants next and offer help contacting his worker with consent.",
+        "Record his account in neutral terms and the support he chose."
+      ],
+      "prompt": "Which phrases help people talk honestly about a return to use?"
+    },
+    {
+      "id": 45,
+      "title": "An expired kit",
+      "story": "Jan notices her only take-home naloxone kit is out of date. She wants a replacement but worries neighbours will recognise her at the nearest service. No one needs the kit right now.",
+      "cat": 1,
+      "position": 10,
+      "choices": [
+        [
+          "Explore discreet collection options and help arrange a replacement promptly.",
+          "Privacy concerns are a practical barrier to keeping lifesaving equipment available."
+        ],
+        [
+          "Offer a leaflet on recognising overdose and leave replacement to her next review.",
+          "Information helps but does not restore reliable access to naloxone."
+        ],
+        [
+          "Assure her that expiry dates never affect how well the medicine works.",
+          "Unfounded reassurance could delay replacement of unreliable equipment."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Respecting privacy can make harm reduction easier to access.",
+      "steps": [
+        "Contact an appropriate pharmacy or local service with her agreement and review the 999 response to overdose.",
+        "Record replacement arrangements, advice offered and agreed follow-up."
+      ],
+      "prompt": "What discreet routes to naloxone could we offer locally?"
+    },
+    {
+      "id": 46,
+      "title": "Mixing tablets and alcohol",
+      "story": "Stevie plans to drink tonight and shows you loose tablets sold to him as diazepam. He asks whether taking them a few hours apart removes the risk. He has not yet taken either.",
+      "cat": 1,
+      "position": 11,
+      "choices": [
+        [
+          "Explain that mixing can suppress breathing and help him explore safer support today.",
+          "The contents are uncertain and a time gap cannot guarantee safety."
+        ],
+        [
+          "Suggest looking up the tablet markings in a medicines directory.",
+          "Appearance alone cannot confirm what an unregulated tablet contains."
+        ],
+        [
+          "Recommend spacing them until he no longer feels the alcohol.",
+          "Feeling sober does not mean the substances cannot interact dangerously."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Clear information about uncertainty helps someone avoid a dangerous combination.",
+      "steps": [
+        "Advise against combining them, offer specialist support and discuss calling 999 for suspected overdose.",
+        "Record his question, reported intentions and advice given."
+      ],
+      "prompt": "How would we respond when someone asks for a guarantee we cannot give?"
+    },
+    {
+      "id": 47,
+      "title": "Smoke in the bedroom",
+      "story": "Mina sometimes falls asleep smoking after drinking. You notice a new scorch mark on her duvet. She fears losing her flat if anyone knows. There is no active fire.",
+      "cat": 1,
+      "position": 12,
+      "choices": [
+        [
+          "Discuss the mark without blame and agree immediate fire precautions and a safety review.",
+          "You can address risk while acknowledging her tenancy fears."
+        ],
+        [
+          "Buy a heavier ashtray and revisit the subject next month.",
+          "An ashtray alone does little if Mina falls asleep holding a cigarette."
+        ],
+        [
+          "Disable the alarm temporarily because its noise makes her anxious.",
+          "Removing early warning endangers Mina and others in the building."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Fire prevention protects the household as well as the individual.",
+      "steps": [
+        "Check for ongoing danger, discourage smoking in bed and raise the risk promptly. Offer a Scottish Fire and Rescue Service home safety visit.",
+        "Record the mark’s location, her account, precautions and referrals."
+      ],
+      "prompt": "What could make a fire safety visit feel supportive rather than punitive?"
+    },
+    {
+      "id": 48,
+      "title": "The morning shift",
+      "story": "Ravi wants help preparing for a warehouse shift. He smells of alcohol, is unsteady and says he will drive because missing work could cost him the job. His keys are in his hand.",
+      "cat": 1,
+      "position": 13,
+      "choices": [
+        [
+          "Explain the immediate danger, offer safe travel alternatives and seek urgent help if he sets off.",
+          "You address the driving risk while recognising the pressure he feels."
+        ],
+        [
+          "Make coffee and wait to see whether he seems steadier.",
+          "Improved alertness cannot establish fitness to drive."
+        ],
+        [
+          "Stand behind the car to prevent him reversing.",
+          "Physical obstruction could cause serious injury."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "A response must protect Ravi, staff and other road users.",
+      "steps": [
+        "Keep a safe distance and call 999 if he is about to drive impaired or is already doing so. Alert the duty lead.",
+        "Record observable signs, exact intentions, alternatives and emergency contacts."
+      ],
+      "prompt": "How do we respond to imminent dangerous driving without putting ourselves in the way?"
+    },
+    {
+      "id": 49,
+      "title": "The birthday envelope",
+      "story": "On your last visit before changing teams, Elsie hands you a sealed card. She says there’s cash inside and looks hurt when you hesitate. Her family rarely visit.",
+      "cat": 2,
+      "position": 4,
+      "choices": [
+        [
+          "Thank her warmly and explain the gifts policy while finding another way to mark the goodbye.",
+          "You recognise the meaning of the gesture without accepting private payment."
+        ],
+        [
+          "Take it unopened and decide what to do at home.",
+          "An unrecorded transfer leaves both of you exposed to misunderstanding."
+        ],
+        [
+          "Accept the money for a staff night out so everyone benefits.",
+          "Sharing cash with colleagues does not remove the conflict of interest."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "A respectful goodbye can honour generosity without financial pressure.",
+      "steps": [
+        "Follow the gifts procedure and offer to share a message of thanks with the team instead.",
+        "Record the offer, stated contents, response and manager advice."
+      ],
+      "prompt": "What words could make declining a gift feel less personal?"
+    },
+    {
+      "id": 50,
+      "title": "An empty chair at Christmas",
+      "story": "Ahmed asks if he can join your family dinner because the local lunch club is closed. You know he has been eating alone since his friend moved away.",
+      "cat": 2,
+      "position": 5,
+      "choices": [
+        [
+          "Acknowledge the loneliness and explore approved holiday activities or contact he would enjoy.",
+          "The need for connection can be addressed within a sustainable support relationship."
+        ],
+        [
+          "Hand over a list of events without checking access.",
+          "A list may be little help if transport or unfamiliar places are barriers."
+        ],
+        [
+          "Invite him to your home as a one-off and keep it outside work.",
+          "Private hospitality blurs roles and may leave him expecting ongoing personal contact."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "Loneliness deserves a thoughtful response even when the invitation is unsuitable.",
+      "steps": [
+        "Check accessible options and agree a realistic holiday contact plan.",
+        "Note his priorities, options checked and any booking he requested."
+      ],
+      "prompt": "What do we know about local support when regular groups close?"
+    },
+    {
+      "id": 51,
+      "title": "A familiar face at the shops",
+      "story": "You see Fiona at the supermarket with two colleagues from her new job. She hasn’t mentioned receiving support at work. She glances towards you but doesn’t approach.",
+      "cat": 2,
+      "position": 6,
+      "choices": [
+        [
+          "Let Fiona decide whether to greet you and keep any conversation neutral.",
+          "She controls who knows about her support."
+        ],
+        [
+          "Introduce yourself simply as someone who visits her at home.",
+          "Even a vague introduction can invite unwanted questions."
+        ],
+        [
+          "Remind her quietly about tomorrow’s medication review as you pass.",
+          "Health information may be overheard in a public place."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "People have a right to a private life beyond the service.",
+      "steps": [
+        "Follow her lead and discuss preferences for future encounters privately.",
+        "Record any agreed contact preference in her plan if relevant, avoiding unnecessary detail about bystanders."
+      ],
+      "prompt": "How can we agree public greetings before a chance meeting?"
+    },
+    {
+      "id": 52,
+      "title": "A favour with a van",
+      "story": "Dylan is moving out of a hostel tomorrow. The removal firm has cancelled and he asks to pay you privately to use your van after work. Storage fees start in the morning.",
+      "cat": 2,
+      "position": 7,
+      "choices": [
+        [
+          "Explain the conflict and help chase approved emergency removal or storage options.",
+          "You protect the working relationship while acting on a real deadline."
+        ],
+        [
+          "Give him the name of a relative who runs a removal business without mentioning the connection.",
+          "A hidden personal interest could influence his choice."
+        ],
+        [
+          "Take cash for fuel and move his belongings after your shift.",
+          "Informal paid work creates financial, insurance and injury risks."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A practical alternative matters when setting limits under time pressure.",
+      "steps": [
+        "Contact housing with permission and agree who will protect essentials if there is a delay.",
+        "Record the cancellation, fees reported, options and agreed responsibility."
+      ],
+      "prompt": "What emergency moving resources could we check before a tenancy ends?"
+    },
+    {
+      "id": 53,
+      "title": "The staff office kettle",
+      "story": "Residents in a supported block ask why staff use their milk and tea during overnight shifts. A colleague says it has always been shared. One tenant pays for most of the shopping.",
+      "cat": 2,
+      "position": 8,
+      "choices": [
+        [
+          "Pause staff use, listen to the tenants and check how supplies are funded.",
+          "Past custom does not establish everyone’s consent."
+        ],
+        [
+          "Replace today’s milk yourself and leave the routine unchanged.",
+          "Replacing one item does not resolve who pays in future."
+        ],
+        [
+          "Add staff refreshments to the residents’ shared fund without discussion.",
+          "Using residents’ money for staff expenses risks financial harm."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Tenants should determine how their own resources are used.",
+      "steps": [
+        "Raise the concern with management, review purchases and agree separate supplies where needed.",
+        "Record the concern, known transactions and action to resolve any loss."
+      ],
+      "prompt": "Where could small everyday costs be falling unfairly on residents?"
+    },
+    {
+      "id": 54,
+      "title": "A lift to the clinic",
+      "story": "The accessible taxi cancels just before Aileen’s appointment. Your car is outside, but you have no approval to transport people and her chair won’t fit. She waited months for the slot.",
+      "cat": 2,
+      "position": 9,
+      "choices": [
+        [
+          "Call the clinic with Aileen and explore approved transport or a remote consultation.",
+          "You protect access to care without compromising travel safety."
+        ],
+        [
+          "Rebook immediately for the next available date without asking about alternatives.",
+          "That may mean another long wait for a problem the clinic could solve today."
+        ],
+        [
+          "Help her into your car and borrow a chair on arrival.",
+          "An unassessed transfer and unauthorised transport can leave her unsafe."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Adjusting arrangements can preserve an appointment when travel falls through.",
+      "steps": [
+        "Check clinical urgency and agree a workable option with the clinic and duty lead.",
+        "Log the cancellation, Aileen’s preference and confirmed arrangements."
+      ],
+      "prompt": "Which services can help when accessible transport falls through?"
+    },
+    {
+      "id": 55,
+      "title": "A number on the fridge",
+      "story": "Your colleague has left a personal mobile number on Tam’s fridge for night-time emergencies. Tam says the worker hasn’t replied since yesterday and asks you to add yours.",
+      "cat": 2,
+      "position": 10,
+      "choices": [
+        [
+          "Check what help he needs now and set up reliable service contacts with him.",
+          "You address possible unmet need and avoid a second private arrangement."
+        ],
+        [
+          "Ask the colleague to remember to reply when off duty.",
+          "An off-duty worker may be unavailable and cannot guarantee cover."
+        ],
+        [
+          "Set up a personal group chat with the rota team and Tam.",
+          "Personal numbers and private messages would bypass secure service systems."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Reliable access to help matters more than reliance on one individual.",
+      "steps": [
+        "Check any outstanding emergency, review agreed numbers in an accessible format and raise the boundary concern through supervision.",
+        "Record missed support reported and the contact plan tested with Tam."
+      ],
+      "prompt": "How do we check that someone can reach the duty service independently?"
+    },
+    {
+      "id": 56,
+      "title": "The spare bedroom",
+      "story": "A tenant’s flat has the only quiet room in the block. Staff have started using it for confidential calls about other residents. She says she doesn’t mind but asks when she can store her sewing there again.",
+      "cat": 2,
+      "position": 11,
+      "choices": [
+        [
+          "Move calls to an authorised private location and support her to reclaim the room.",
+          "The flat is her home and callers deserve confidentiality too."
+        ],
+        [
+          "Create a booking rota so she knows when the room is free.",
+          "A rota makes staff use predictable but leaves the imbalance in place."
+        ],
+        [
+          "Continue using it because her verbal agreement covers private calls.",
+          "Her agreement cannot authorise exposing other people’s information."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Tenants deserve control of their space and confidential information.",
+      "steps": [
+        "Raise the practice with management and report any suspected information breach through the correct route.",
+        "Note the use reported, her wishes and action without repeating other residents’ details."
+      ],
+      "prompt": "What alternatives do we have for private calls on outreach shifts?"
+    },
+    {
+      "id": 57,
+      "title": "A witness for a will",
+      "story": "Bill asks you to witness his new will before his solicitor closes. He says you aren’t a beneficiary but the relative waiting outside has arranged everything. He seems unsure about one page.",
+      "cat": 2,
+      "position": 12,
+      "choices": [
+        [
+          "Pause and help Bill seek independent legal advice in private.",
+          "You avoid stepping outside your role and give him space to express doubts."
+        ],
+        [
+          "Read through the document and explain what you think the page means.",
+          "Informal legal interpretation could mislead Bill."
+        ],
+        [
+          "Sign as a favour because you have nothing to gain.",
+          "Your signature could become part of a disputed decision made under pressure."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Bill needs an opportunity to understand and express his own wishes.",
+      "steps": [
+        "Follow organisational rules on witnessing documents and raise any coercion concerns promptly under protection procedures.",
+        "Record the request, expressed uncertainty, people present and advice sought."
+      ],
+      "prompt": "How do we support access to legal advice without taking on a legal role?"
+    },
+    {
+      "id": 58,
+      "title": "The communal curfew",
+      "story": "After two noise complaints, staff suggest everyone in the supported flats must be indoors by ten. Shona works late shifts and worries staff will stop letting her in.",
+      "cat": 2,
+      "position": 13,
+      "choices": [
+        [
+          "Check access rights with housing and discuss the specific noise concerns with tenants.",
+          "Targeted solutions avoid restricting unrelated routines."
+        ],
+        [
+          "Ask residents to vote on the curfew at the next meeting.",
+          "A majority vote alone cannot change an individual tenancy right."
+        ],
+        [
+          "Hold the entrance keys overnight until residents adjust their routines.",
+          "Denying home access can leave people stranded and unsafe."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "People should influence shared arrangements without losing individual rights.",
+      "steps": [
+        "Ensure safe access tonight and explore practical noise reduction with those involved.",
+        "Record specific incidents reported, tenancy advice and agreed adjustments."
+      ],
+      "prompt": "How can we address noise without imposing blanket restrictions?"
+    },
+    {
+      "id": 59,
+      "title": "A phone that never stops",
+      "story": "During budgeting support, Kelly’s partner calls six times asking where she is. Kelly whispers that he reads her messages and asks whether you can send a domestic abuse helpline number.",
+      "cat": 3,
+      "position": 4,
+      "choices": [
+        [
+          "Check privately whether it’s safe to talk and agree a safe contact method first.",
+          "A useful resource can create danger if a controlling partner discovers it."
+        ],
+        [
+          "Write the number on a card and slip it into her purse.",
+          "A hidden card could still be found during a search."
+        ],
+        [
+          "Text the number under a false name so he won’t recognise it.",
+          "A disguised contact could be detected on a monitored phone."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Safe communication is part of protection from coercion.",
+      "steps": [
+        "Check immediate danger, call 999 in an emergency and follow domestic abuse and adult protection procedures. Offer specialist help safely.",
+        "Record her words and safe contact restrictions in the appropriate secure record."
+      ],
+      "prompt": "How can we share support options when devices may be monitored?"
+    },
+    {
+      "id": 60,
+      "title": "A new online friendship",
+      "story": "Malcolm shows you a message from an online partner asking him to transfer £600 for travel. His rent is already overdue and the sender says he must pay within an hour.",
+      "cat": 3,
+      "position": 5,
+      "choices": [
+        [
+          "Ask permission to review warning signs and support a pause while he contacts his bank independently.",
+          "You protect his dignity while creating time to check possible fraud."
+        ],
+        [
+          "Tell him online relationships rarely work and suggest deleting the app.",
+          "Judgement can discourage disclosure and leaves the payment risk unresolved."
+        ],
+        [
+          "Log into his banking app for him to block all transfers.",
+          "Taking control of private credentials goes beyond your authority."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Malcolm should be involved in decisions about his finances and protection.",
+      "steps": [
+        "Check whether money has already moved, support prompt contact via trusted bank details and raise exploitation concerns under local procedures.",
+        "Record reported demands, timing and action without passwords or account details."
+      ],
+      "prompt": "How do we discuss possible fraud while respecting a valued relationship?"
+    },
+    {
+      "id": 61,
+      "title": "Marks from a belt",
+      "story": "A new lap belt holds Cathy in her chair. She points to a red mark and says she can’t reach the buckle. Her brother says it stops falls. You find no belt in the support plan.",
+      "cat": 3,
+      "position": 6,
+      "choices": [
+        [
+          "Check her immediate safety and seek urgent qualified help about the restriction and injury.",
+          "A well-intended device may still cause harm or unlawfully restrict movement."
+        ],
+        [
+          "Arrange to discuss it at the next routine equipment review.",
+          "The mark and inability to release the belt require action sooner."
+        ],
+        [
+          "Tighten the belt to stop her sliding underneath it.",
+          "Changing unassessed equipment risks entrapment and further injury."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Freedom of movement and bodily comfort need active protection.",
+      "steps": [
+        "Get immediate assistance to make her safe, calling 999 for breathing difficulty or serious danger. Escalate through protection and equipment procedures.",
+        "Note the device position, visible mark, her words and advice received."
+      ],
+      "prompt": "What would alert us to a restriction being used without proper assessment?"
+    },
+    {
+      "id": 62,
+      "title": "The payslip that never comes",
+      "story": "Tomas cleans a café most nights in exchange for a room. He says the owner keeps his passport and he owes money for food. The owner offers to interpret your questions.",
+      "cat": 3,
+      "position": 7,
+      "choices": [
+        [
+          "Arrange a safe private conversation with an independent interpreter and raise suspected exploitation.",
+          "Control of documents and accommodation can make speaking freely difficult."
+        ],
+        [
+          "Ask the owner to explain the employment arrangement first.",
+          "The person controlling access may influence the account and increase risk."
+        ],
+        [
+          "Demand the passport back in front of the owner and threaten to report them.",
+          "Direct confrontation could trigger retaliation or sudden loss of accommodation."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Protection planning must account for reliance on someone for shelter.",
+      "steps": [
+        "Assess immediate danger, follow local adult protection and trafficking procedures and seek safe accommodation advice.",
+        "Record Tomas’s account, who was present, interpretation arrangements and referrals."
+      ],
+      "prompt": "How could we obtain independent interpretation without increasing danger?"
+    },
+    {
+      "id": 63,
+      "title": "An unexplained burn",
+      "story": "While helping Salma prepare tea, you notice a fresh burn on her wrist. She says she did it cooking, then quietly asks if you would have to tell her husband if someone hurt her.",
+      "cat": 3,
+      "position": 8,
+      "choices": [
+        [
+          "Explain confidentiality limits, check immediate safety and listen without pressing for details.",
+          "She can disclose at her own pace while you respond to injury and possible harm."
+        ],
+        [
+          "Ask her to tell you explicitly who did it before raising a concern.",
+          "A complete disclosure is not required to act on a concern."
+        ],
+        [
+          "Call her husband to clarify the accident and organise dressings.",
+          "Contacting someone who may pose a risk could endanger her."
+        ]
+      ],
+      "principle": "Compassion",
+      "why": "A tentative question deserves a calm and trustworthy response.",
+      "steps": [
+        "Arrange appropriate first aid and urgent medical advice, agree safe contact and follow protection procedures promptly.",
+        "Record the visible injury and both statements in her own words, plus actions taken."
+      ],
+      "prompt": "How would we explain who needs to know about a possible injury?"
+    },
+    {
+      "id": 64,
+      "title": "The food cupboard lock",
+      "story": "At a shared tenancy, a padlock has appeared on the kitchen cupboard. One resident says staff introduced it to manage another person’s eating. He now waits for staff before he can have breakfast.",
+      "cat": 3,
+      "position": 9,
+      "choices": [
+        [
+          "Check everyone has safe access to food and raise the unplanned restriction immediately.",
+          "A measure directed at one person may deprive several people of basic choices."
+        ],
+        [
+          "Ask staff to add more scheduled snack rounds.",
+          "More rounds still leave people dependent on staff for their own food."
+        ],
+        [
+          "Give one resident the key and ask him to monitor the others.",
+          "This shifts control to a peer and could create conflict or neglect."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Every tenant deserves dignified access to food within their own support arrangements.",
+      "steps": [
+        "Address hunger or health risks now and request a review of authority, consent and less restrictive options through the protection lead.",
+        "Record exactly what was locked, who reported missing food and immediate arrangements."
+      ],
+      "prompt": "How do we check the impact of one person’s plan on everyone sharing a home?"
+    },
+    {
+      "id": 65,
+      "title": "A photograph on a group chat",
+      "story": "A colleague shows you a private staff chat containing a photo of a tenant asleep in the lounge with mocking comments. They ask you to help get the picture deleted before the tenant sees it.",
+      "cat": 3,
+      "position": 10,
+      "choices": [
+        [
+          "Stop further sharing and report the concern through protection and information governance routes.",
+          "The tenant needs protection and the incident needs proper handling."
+        ],
+        [
+          "Ask the sender to apologise and treat it as a poor joke.",
+          "An apology alone cannot contain a privacy breach or address possible abuse."
+        ],
+        [
+          "Forward the photo to your own account as evidence.",
+          "Making another unauthorised copy increases exposure."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Privacy and respect extend to how staff communicate away from the home.",
+      "steps": [
+        "Seek prompt advice on preserving evidence securely without circulating it. Escalate through an alternative route if needed.",
+        "Record what you saw, time, reporting route and instructions without copying the image."
+      ],
+      "prompt": "Where do we report a concern if our usual supervisor is in the chat?"
+    },
+    {
+      "id": 66,
+      "title": "A change in affection",
+      "story": "Rose, who uses picture cards, pushes away a particular worker’s photo and points to the symbol for pain. She normally chooses this worker. A colleague suggests she dislikes the new uniform.",
+      "cat": 3,
+      "position": 11,
+      "choices": [
+        [
+          "Use familiar aids and open prompts, check for pain and report the change promptly.",
+          "You recognise a possible disclosure without assuming what Rose means."
+        ],
+        [
+          "Try a different picture of the worker tomorrow to see whether she repeats it.",
+          "Waiting for repetition could delay care or protection."
+        ],
+        [
+          "Keep asking whether that worker hit her until she gives a clear answer.",
+          "Leading questions can distress Rose and distort her communication."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Accessible communication gives Rose a way to describe harm or discomfort.",
+      "steps": [
+        "Arrange assessment of pain and safe staffing through the duty lead while following protection procedures.",
+        "Record the precise sequence of gestures, symbols, prompts and responses."
+      ],
+      "prompt": "How can we describe a non-verbal disclosure without adding our interpretation?"
+    },
+    {
+      "id": 67,
+      "title": "The pressure to share",
+      "story": "At the post office, a neighbour puts a shopping list in Archie’s hand. Archie says he must buy these items every pension day or the neighbour will stop helping him up the stair.",
+      "cat": 3,
+      "position": 12,
+      "choices": [
+        [
+          "Find a safe opportunity to ask about pressure and arrange alternative help with access.",
+          "His reliance on practical help may make refusing difficult."
+        ],
+        [
+          "Suggest splitting the shopping bill more evenly.",
+          "A fairer-looking arrangement can still involve coercion."
+        ],
+        [
+          "Challenge the neighbour in the queue about exploiting Archie.",
+          "A public accusation could expose Archie to retaliation."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Reducing dependence on a possible source of harm supports real choice.",
+      "steps": [
+        "Check safe access home today and raise suspected financial harm promptly through adult protection routes.",
+        "Record the demand reported, his stated concerns and safe assistance arranged."
+      ],
+      "prompt": "Which practical supports might reduce someone’s dependence on a neighbour?"
+    },
+    {
+      "id": 68,
+      "title": "A request for silence",
+      "story": "A night worker tells you they heard a senior colleague threaten to withhold care if a resident rang again. They fear losing shifts and ask you to wait until they have proof.",
+      "cat": 3,
+      "position": 13,
+      "choices": [
+        [
+          "Listen, explain your responsibility to act and use a reporting route independent of the colleague.",
+          "A concern can be raised without investigating or proving the allegation first."
+        ],
+        [
+          "Ask the worker to collect more examples over the coming week.",
+          "Further delay may leave residents exposed to intimidation."
+        ],
+        [
+          "Arrange a private meeting between the two workers to resolve the disagreement.",
+          "Treating a threat as a staff dispute may invite pressure and hide unmet care."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Prompt escalation helps ensure the resident still has safe access to care.",
+      "steps": [
+        "Check resident welfare and use protection and whistleblowing routes as appropriate, including the council route for suspected harm.",
+        "Distinguish what you were told from what you witnessed and log recipients and times."
+      ],
+      "prompt": "Which route is available if the person named normally handles incident reports?"
+    },
+    {
+      "id": 69,
+      "title": "A move nobody discussed",
+      "story": "June learns that her son has arranged a move to another town and told the landlord she’s leaving. He says he has power of attorney. June says she wants to stay and hasn’t seen any paperwork.",
+      "cat": 3,
+      "position": 14,
+      "choices": [
+        [
+          "Listen to June privately and seek urgent housing and legal advice about the claimed authority.",
+          "An attorney’s powers depend on the document, scope and circumstances."
+        ],
+        [
+          "Ask her son to explain the benefits of moving again at a family meeting.",
+          "A meeting alone may not protect her position before the tenancy ends."
+        ],
+        [
+          "Help clear the flat on his instructions because he says he has authority.",
+          "The move could cause irreversible housing loss against June’s wishes."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "June’s wishes belong at the centre of decisions about her home.",
+      "steps": [
+        "Support urgent contact with housing and advocacy, verify authority through appropriate channels and raise possible coercion under protection procedures.",
+        "Note June’s words, claimed authority, dates and actions to protect her tenancy."
+      ],
+      "prompt": "What do we need to verify before acting on instructions from a relative?"
+    },
+    {
+      "id": 70,
+      "title": "Ice on the steps",
+      "story": "Freezing rain has coated the outside steps to a basement flat. Ian phones to say his heating is off and asks you to hurry. There is no handrail.",
+      "cat": 4,
+      "position": 4,
+      "choices": [
+        [
+          "Stay on safe ground, check Ian’s condition by phone and arrange urgent safe access through duty staff.",
+          "This addresses cold exposure without risking a fall that could leave both of you stranded."
+        ],
+        [
+          "Wait in the car for the rain to ease before contacting anyone.",
+          "Waiting without checking his condition may delay essential support."
+        ],
+        [
+          "Ask Ian to climb the steps to meet you halfway.",
+          "This transfers the fall risk to someone who may already be cold or unwell."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Weather can change both travel safety and the urgency of a visit.",
+      "steps": [
+        "Seek emergency help for serious symptoms and arrange heating support and alternative access.",
+        "Log conditions, Ian’s reported wellbeing and the confirmed cover plan."
+      ],
+      "prompt": "Who coordinates essential visits when a street becomes unsafe?"
+    },
+    {
+      "id": 71,
+      "title": "A smell at the door",
+      "story": "You smell gas at the entrance to a tenement. The tenant upstairs is hard of hearing and may not hear a knock. Your next instinct is to buzz every flat.",
+      "cat": 4,
+      "position": 5,
+      "choices": [
+        [
+          "Move away, avoid electrical switches and report the suspected leak from a safe location.",
+          "Operating a buzzer could ignite gas and responders need the access information."
+        ],
+        [
+          "Phone the letting agent from outside and wait for their contractor.",
+          "A routine repair route could delay an emergency response."
+        ],
+        [
+          "Go upstairs to find the source before making a report.",
+          "Entering the building risks exposure and delays specialist help."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Keeping clear of a suspected leak protects staff and residents.",
+      "steps": [
+        "Call the National Gas Emergency Service on 0800 111 999 from safety and 999 for immediate danger. Tell responders about hearing and access needs.",
+        "Record where you noticed the smell, call times and instructions."
+      ],
+      "prompt": "How do we tell responders about someone who may miss an evacuation warning?"
+    },
+    {
+      "id": 72,
+      "title": "The missed check-out",
+      "story": "You are covering duty when a lone colleague misses check-out after a visit with a known risk history. Their mobile goes to voicemail. The next worker offers to pop round alone.",
+      "cat": 4,
+      "position": 6,
+      "choices": [
+        [
+          "Activate the missed-contact procedure immediately and give responders the last confirmed location.",
+          "A coordinated response avoids sending another person into an unknown risk."
+        ],
+        [
+          "Keep ringing until the next scheduled check-in.",
+          "Repeated calls alone may delay a time-critical welfare response."
+        ],
+        [
+          "Send the nearby worker inside to check quietly.",
+          "A second unprotected entry can put another colleague at risk."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A missed safety contact needs action at the agreed threshold.",
+      "steps": [
+        "Follow timed escalation, call 999 if danger is suspected and keep the duty line available.",
+        "Record expected and actual times, contact attempts, decisions and confirmation of safety."
+      ],
+      "prompt": "Where would we find the last verified visit details during a missed contact?"
+    },
+    {
+      "id": 73,
+      "title": "A tail on the walk back",
+      "story": "After a late visit, a visitor follows you down two streets asking which flat you are going to next. He is getting closer. Your next appointment is a confidential address.",
+      "cat": 4,
+      "position": 7,
+      "choices": [
+        [
+          "Head towards a staffed public place and use emergency support if threatened.",
+          "You avoid revealing another address and improve access to help."
+        ],
+        [
+          "Stop to explain confidentiality and try to resolve his question.",
+          "Stopping may allow him to close the distance while you are isolated."
+        ],
+        [
+          "Go straight to the next flat and ask the tenant to let you in quickly.",
+          "That could lead a threat to another person’s door."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Staff safety and the privacy of people receiving support both need protection.",
+      "steps": [
+        "Call 999 for immediate danger, use your alarm as appropriate and notify duty staff from safety to rearrange cover.",
+        "Log times, locations, words used and safety arrangements."
+      ],
+      "prompt": "Which staffed places are available on our evening routes?"
+    },
+    {
+      "id": 74,
+      "title": "A fall behind the door",
+      "story": "You hear Nina calling from inside. She says she fell and is lying against the inward-opening door. You have a key but opening the door may push her along the floor. She reports severe hip pain.",
+      "cat": 4,
+      "position": 8,
+      "choices": [
+        [
+          "Call 999, explain the blocked access and keep talking to Nina from safety.",
+          "The injury and doorway need a coordinated rescue."
+        ],
+        [
+          "Wait for a second care worker before deciding whether medical help is needed.",
+          "Another worker may help with access but should not delay assessment of serious injury."
+        ],
+        [
+          "Push the door just wide enough to squeeze in and lift her clear.",
+          "Movement could worsen an injury and place you at manual handling risk."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Emergency planning must account for the physical layout of the home.",
+      "steps": [
+        "Follow call-handler instructions, alert duty staff and tell responders about alternative authorised access.",
+        "Record her reported symptoms, location, calls and handover."
+      ],
+      "prompt": "What access details would be useful to emergency crews at a narrow stair?"
+    },
+    {
+      "id": 75,
+      "title": "A last-minute address change",
+      "story": "A text from an unfamiliar number says your next tenant is at a friend’s flat and needs support there. It includes a correct first name and an entry code. The rota still shows his usual home.",
+      "cat": 4,
+      "position": 9,
+      "choices": [
+        [
+          "Verify the change through known service contacts before travelling and check for urgent needs.",
+          "You protect confidentiality and keep your location known to the team."
+        ],
+        [
+          "Text back asking for the tenant’s date of birth as proof.",
+          "A stranger may know personal details and the exchange creates a privacy risk."
+        ],
+        [
+          "Go to the new address and update the rota once you arrive.",
+          "An unassessed location leaves colleagues unable to respond reliably if you need help."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Safe visits depend on verified information and an accurate location.",
+      "steps": [
+        "Ask duty staff to confirm identity, risk arrangements and check-ins before any change.",
+        "Log the request and verification outcome without copying access codes into general notes."
+      ],
+      "prompt": "How do we verify an urgent change when the main office is closed?"
+    },
+    {
+      "id": 76,
+      "title": "The broken hoist",
+      "story": "On a single-worker welfare visit, Ali asks you to transfer him from his chair to bed. His hoist is showing a fault. The second worker is delayed and he is in discomfort.",
+      "cat": 4,
+      "position": 10,
+      "choices": [
+        [
+          "Check his immediate needs and arrange trained assistance and safe equipment urgently.",
+          "You address discomfort without improvising an unsafe transfer."
+        ],
+        [
+          "Ask him to wait until tomorrow’s equipment appointment.",
+          "Prolonged sitting may increase pain, pressure damage and unmet personal care."
+        ],
+        [
+          "Use the faulty hoist once with a neighbour steadying the sling.",
+          "Unverified equipment and an untrained helper present serious injury risks."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "A safe handling plan protects the person and everyone assisting.",
+      "steps": [
+        "Follow the moving and handling plan, keep faulty equipment out of use and escalate pain or urgent health needs.",
+        "Record the fault, Ali’s account, interim support and confirmed response time."
+      ],
+      "prompt": "What is our contingency when equipment fails out of hours?"
+    },
+    {
+      "id": 77,
+      "title": "An aggressive message",
+      "story": "An angry relative leaves a voicemail saying they will be waiting outside your next visit to “sort you out”. The person receiving care is due time-sensitive support.",
+      "cat": 4,
+      "position": 11,
+      "choices": [
+        [
+          "Stay away from the address, alert duty staff immediately and arrange safe cover.",
+          "The threat can be assessed while essential care is protected."
+        ],
+        [
+          "Return the call from your own mobile to explain the delay.",
+          "This exposes your number and could escalate the exchange."
+        ],
+        [
+          "Attend with a new colleague without reporting the threat.",
+          "A second worker alone does not address a specific threat to staff."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "The support plan must adapt promptly to new information.",
+      "steps": [
+        "Call 999 for immediate danger, preserve the voicemail securely and agree any police contact and visit changes with duty staff.",
+        "Record exact wording, time, escalation and arrangements for essential care."
+      ],
+      "prompt": "How can we warn colleagues promptly without spreading unnecessary personal details?"
+    },
+    {
+      "id": 78,
+      "title": "The blocked fire exit",
+      "story": "During your evening visit a fire alarm sounds and you see smoke in the stair. The tenant uses a wheelchair and the agreed escape route appears blocked. A neighbour offers to carry him down.",
+      "cat": 4,
+      "position": 12,
+      "choices": [
+        [
+          "Call 999, describe the smoke and mobility needs and follow the building plan and emergency advice.",
+          "The safest route depends on the building and current fire conditions."
+        ],
+        [
+          "Wait for the building manager to confirm whether the alarm is genuine.",
+          "Visible smoke is reason to act immediately."
+        ],
+        [
+          "Accept the neighbour’s help to carry the chair through the smoky stair.",
+          "Smoke exposure and an improvised carry could cause fatal injury."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Accessible emergency arrangements matter when an exit becomes unusable.",
+      "steps": [
+        "Keep clear of smoke, close doors if safe and tell responders your precise location and any changes.",
+        "Once safe record hazards, instructions followed and issues for evacuation plan review."
+      ],
+      "prompt": "How would we describe our exact position to crews in a large block?"
+    },
+    {
+      "id": 79,
+      "title": "A tired drive home",
+      "story": "After several extra calls, you notice you have drifted across a lane twice. One rural visit remains and the person relies on staff to prepare food. The duty phone is busy.",
+      "cat": 4,
+      "position": 13,
+      "choices": [
+        [
+          "Stop somewhere safe and use the backup escalation route to arrange cover.",
+          "Fatigue is already affecting driving and the outstanding visit needs a named response."
+        ],
+        [
+          "Open a window and drive on slowly to the next lay-by after the village.",
+          "Cold air does not reliably restore alertness. Stop at the first safe opportunity."
+        ],
+        [
+          "Ask the tenant to keep you talking on speakerphone as you drive.",
+          "A call adds distraction and asks someone receiving care to manage your safety."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Fatigue that affects driving puts other people at risk too.",
+      "steps": [
+        "Do not resume driving while impaired. Confirm meal support and safe onward travel through duty arrangements.",
+        "Log the near miss, time stopped, contact attempts and agreed cover."
+      ],
+      "prompt": "How do we raise fatigue concerns before the final visits of a shift?"
+    },
+    {
+      "id": 80,
+      "title": "The discharge bag",
+      "story": "Back from hospital, Sandra has a new packet with a different strength from the blister pack on the table. Both list the same medicine. She says the doctor changed something but she was tired.",
+      "cat": 5,
+      "position": 4,
+      "choices": [
+        [
+          "Pause the uncertain medicine and obtain prompt reconciliation from the clinical team.",
+          "A verified current instruction is needed to avoid duplicate or incorrect dosing."
+        ],
+        [
+          "Follow the blister pack because it matches the existing care record.",
+          "The existing record may have been superseded in hospital."
+        ],
+        [
+          "Give both because the new packet may be an extra prescription.",
+          "Two supplies of the same medicine could cause overdose."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Hospital discharge can change medication support immediately.",
+      "steps": [
+        "Contact the pharmacist or prescriber and duty lead promptly, highlighting time-critical medicines. Obtain authorised updated instructions.",
+        "Record both labels, the discrepancy, advice and action on the relevant records."
+      ],
+      "prompt": "How do we obtain current instructions after a weekend discharge?"
+    },
+    {
+      "id": 81,
+      "title": "A patch still in place",
+      "story": "While assisting with dressing, you see two pain relief patches on Angus’s skin. His record lists one. He is unusually drowsy and hard to wake. His daughter thinks one patch is old.",
+      "cat": 5,
+      "position": 5,
+      "choices": [
+        [
+          "Call 999 immediately and report possible medicine toxicity and the patches.",
+          "Difficulty waking can indicate a life-threatening reaction requiring immediate help."
+        ],
+        [
+          "Check patch dates with the pharmacy before deciding whether to call emergency services.",
+          "Identifying the patches matters but must not delay urgent treatment."
+        ],
+        [
+          "Remove the older-looking patch and let him sleep while you complete the visit.",
+          "Toxic effects can continue and appearance alone cannot establish what happened."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Reduced responsiveness requires urgent attention regardless of the suspected cause.",
+      "steps": [
+        "Check breathing, follow 999 instructions including CPR if breathing is abnormal and share medicine details with responders.",
+        "Document patch locations, observed responses, timings, instructions and handover."
+      ],
+      "prompt": "What medicine information can we gather without delaying an emergency call?"
+    },
+    {
+      "id": 82,
+      "title": "Consent through a screen",
+      "story": "Holly usually confirms medication choices on a speech device. Its battery is flat and her brother answers yes before she has a chance to respond. She turns her head away.",
+      "cat": 5,
+      "position": 6,
+      "choices": [
+        [
+          "Pause and use her agreed backup communication method to check her wishes.",
+          "Turning away deserves attention and communication support may restore choice."
+        ],
+        [
+          "Ask her brother what she normally decides at this time.",
+          "Familiarity helps interpret communication but cannot establish today’s choice."
+        ],
+        [
+          "Proceed on her brother’s permission alone because the tablets are routine.",
+          "A family relationship alone gives no authority to override Holly’s wishes."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Holly should have a direct way to agree, refuse or ask a question.",
+      "steps": [
+        "Allow time and seek prompt advice if consent remains unclear or timing is critical.",
+        "Record communication methods, Holly’s actual response and the medication outcome."
+      ],
+      "prompt": "Which backup communication options are included in our plans?"
+    },
+    {
+      "id": 83,
+      "title": "A dropped tablet",
+      "story": "A tablet falls onto a patterned rug while you assist Mairi. You can’t see it and her toddler grandson is due in ten minutes. Mairi asks you to take another from tomorrow’s pack.",
+      "cat": 5,
+      "position": 7,
+      "choices": [
+        [
+          "Keep others away from the area and seek prompt advice about the missing tablet and dose.",
+          "You address both accidental ingestion and safe replacement."
+        ],
+        [
+          "Leave a note for the family and search again after your next visit.",
+          "A mobile child could find the tablet before anyone reads the note."
+        ],
+        [
+          "Use tomorrow’s tablet now and mark today as given without logging the loss.",
+          "The missing medicine remains a hazard and the stock record becomes unreliable."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Safe medicines support includes others who may encounter a loose dose.",
+      "steps": [
+        "Secure the area, alert the lead and seek pharmacy advice. Get immediate medical help for possible ingestion, calling 999 for suspected poisoning.",
+        "Record the medicine, search, loss, advice and actual administration accurately."
+      ],
+      "prompt": "How would we manage an unrecovered tablet before children arrive?"
+    },
+    {
+      "id": 84,
+      "title": "An unopened fridge",
+      "story": "After an overnight power cut, Isla asks whether her refrigerated injections can still be used. There is no maximum temperature record. Her next dose is due shortly.",
+      "cat": 5,
+      "position": 8,
+      "choices": [
+        [
+          "Seek urgent medicine-specific advice from a pharmacist or clinical team before use.",
+          "Temperature limits vary by product and the timing of treatment matters."
+        ],
+        [
+          "Rely on how cold the fridge feels now that power is back.",
+          "Current temperature cannot establish conditions during the outage."
+        ],
+        [
+          "Discard the entire supply immediately and skip treatment until the next delivery.",
+          "This may interrupt essential treatment and waste usable stock."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A storage problem needs a timely plan for treatment continuity.",
+      "steps": [
+        "Follow storage instructions, keep affected stock identified separately and agree urgent replacement or dosing advice with a clinician.",
+        "Record outage estimates, available readings, product details and advice."
+      ],
+      "prompt": "Where can we get medicine storage advice before the pharmacy opens?"
+    },
+    {
+      "id": 85,
+      "title": "Herbal help with sleep",
+      "story": "Robbie shows you a sleep supplement bought online and asks you to add it to his evening tablets. He takes several prescribed medicines and says natural products cannot interact.",
+      "cat": 5,
+      "position": 9,
+      "choices": [
+        [
+          "Ask what he hopes it will help and offer a pharmacist review before combining it.",
+          "You acknowledge his goal while checking interactions and your role."
+        ],
+        [
+          "Suggest taking it separately from prescribed medicines by a few hours.",
+          "A gap does not rule out interactions or prolonged sedation."
+        ],
+        [
+          "Add it to the weekly organiser because he bought it himself.",
+          "Changing an organiser without authorisation could create medication errors."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Robbie needs reliable information to make his own treatment choices.",
+      "steps": [
+        "Check for any doses already taken, seek appropriate clinical advice and follow the agreed support plan.",
+        "Record the named product, request, reported use and pharmacist advice."
+      ],
+      "prompt": "How can we ask about non-prescribed products without sounding critical?"
+    },
+    {
+      "id": 86,
+      "title": "Vomiting after a dose",
+      "story": "Ten minutes after her morning medicines, Frances vomits. She can see part of a tablet and asks you to repeat everything because she worries her epilepsy medicine didn’t work.",
+      "cat": 5,
+      "position": 10,
+      "choices": [
+        [
+          "Check her condition and seek urgent clinical advice about the specific medicines.",
+          "The amount absorbed is uncertain and seizure prevention is time-sensitive."
+        ],
+        [
+          "Wait until the evening round to see whether she feels better.",
+          "Waiting may miss important advice about a time-critical dose."
+        ],
+        [
+          "Repeat the whole round because a tablet is visible.",
+          "Other medicines may already have been absorbed, risking double dosing."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Responding to illness includes avoiding both extra and missed doses.",
+      "steps": [
+        "Follow her emergency plan for serious symptoms and do not repeat doses without clinical direction.",
+        "Record administration and vomiting times, what was seen, symptoms and instructions."
+      ],
+      "prompt": "What facts will the clinician need when absorption is uncertain?"
+    },
+    {
+      "id": 87,
+      "title": "A locked drawer",
+      "story": "George wants to take charge of his own inhalers again after a hospital stay. Staff still hold the drawer key under an old plan. He is comfortable now but worries about access if breathless overnight.",
+      "cat": 5,
+      "position": 11,
+      "choices": [
+        [
+          "Check immediate access to relief and arrange a prompt supported review with George.",
+          "Self-management and safe access can be considered together."
+        ],
+        [
+          "Leave the plan unchanged until the next annual review.",
+          "An outdated arrangement may block access to essential relief."
+        ],
+        [
+          "Hand over the key to the shared medicines cabinet for the night.",
+          "This could expose other people’s medicines and private records."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "A person’s ability and wish to manage medicines can change.",
+      "steps": [
+        "Ensure a safe agreed route to urgent relief now, involve the clinical team and update the plan through authorised review.",
+        "Record George’s request, current access, interim plan and review responsibility."
+      ],
+      "prompt": "How do we support a return to independence after hospital care?"
+    },
+    {
+      "id": 88,
+      "title": "A label no one can read",
+      "story": "A liquid medicine label has been damaged by a spill. Two similar bottles are stored together. Rena points to one and says the dose is a kitchen spoonful. Your record lists millilitres.",
+      "cat": 5,
+      "position": 12,
+      "choices": [
+        [
+          "Pause and seek prompt pharmacy verification of the product, strength and measuring device.",
+          "A volume only makes sense when the correct liquid and concentration are confirmed."
+        ],
+        [
+          "Use a measuring syringe with the bottle Rena recognises.",
+          "The syringe improves accuracy but cannot verify the bottle’s contents."
+        ],
+        [
+          "Compare the colours and use the household spoon she normally chooses.",
+          "Appearance and household spoon sizes cannot establish a safe dose."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Clear identification protects against medicine and measurement errors.",
+      "steps": [
+        "Keep unclear bottles separate under policy and seek timely relabelling or replacement and dose advice.",
+        "Record label damage, dose status, pharmacy response and follow-up."
+      ],
+      "prompt": "What checks would prevent two similar liquids being confused?"
+    },
+    {
+      "id": 89,
+      "title": "Fasting and a changed routine",
+      "story": "Yusuf plans to fast during Ramadan and asks you to move all his daytime medicines to sunset starting tomorrow. He is worried a clinician will simply tell him not to fast.",
+      "cat": 5,
+      "position": 13,
+      "choices": [
+        [
+          "Ask about his priorities and help arrange a medication review before changing times.",
+          "A clinician can consider safe options alongside his religious practice."
+        ],
+        [
+          "Suggest moving only the medicines usually taken with food.",
+          "Even these may need particular intervals or monitoring."
+        ],
+        [
+          "Combine the daytime doses at sunset as requested.",
+          "Taking several doses together can cause toxicity or loss of symptom control."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "Respecting faith includes supporting informed decisions about treatment.",
+      "steps": [
+        "Seek timely prescriber or pharmacist advice with Yusuf and follow authorised changes only. Respect and escalate any declined doses appropriately.",
+        "Record his preferences, clinical advice and confirmed schedule changes."
+      ],
+      "prompt": "How early could we invite discussion about changes to daily routines?"
+    },
+    {
+      "id": 90,
+      "title": "A complaint in another language",
+      "story": "Mei hands you a letter in written Chinese about missed calls. Her adult son offers to translate but she shakes her head and points to the telephone. The office is closing soon.",
+      "cat": 6,
+      "position": 4,
+      "choices": [
+        [
+          "Accept the concern and offer independent language support in her preferred format.",
+          "Mei can speak freely without depending on a relative she has declined."
+        ],
+        [
+          "Ask her to bring an English version next time.",
+          "Translation becomes her burden and the missed care may continue."
+        ],
+        [
+          "Photograph the letter for a free online translation site.",
+          "Sensitive information could leave approved systems without permission."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Language should not prevent someone raising concerns about care.",
+      "steps": [
+        "Check urgent unmet needs now, arrange an approved interpreter and explain when she will hear back.",
+        "Log receipt, stated preferences, interim care checks and follow-up owner."
+      ],
+      "prompt": "How would we acknowledge a concern before interpretation is available?"
+    },
+    {
+      "id": 91,
+      "title": "The wrong name again",
+      "story": "Alex says a worker keeps using a former name in the communal kitchen despite several reminders. They want it to stop but fear a meeting will draw more attention.",
+      "cat": 6,
+      "position": 5,
+      "choices": [
+        [
+          "Apologise privately, ask how Alex wants to be addressed and agree discreet action.",
+          "You can correct everyday practice without demanding public explanation."
+        ],
+        [
+          "Reassure Alex the worker probably just needs more time.",
+          "Intent does not resolve repeated embarrassment or stop the behaviour."
+        ],
+        [
+          "Explain Alex’s name history at the next residents’ meeting.",
+          "Public disclosure could expose private information and cause further harm."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "People deserve to be addressed as they choose and have their privacy protected.",
+      "steps": [
+        "Check approved records with Alex, raise repeated conduct appropriately and agree confidential feedback.",
+        "Record the concern and requested changes without unnecessary personal history."
+      ],
+      "prompt": "How can we correct a colleague discreetly in a shared space?"
+    },
+    {
+      "id": 92,
+      "title": "No reply from the office",
+      "story": "Three weeks ago Mo asked why support hours had fallen. He shows you two unanswered messages and says he is thinking of contacting the Care Inspectorate. You don’t know where his complaint sits.",
+      "cat": 6,
+      "position": 6,
+      "choices": [
+        [
+          "Acknowledge the delay, check immediate gaps and support his choice of complaint route.",
+          "He can seek an update and approach the regulator directly about registered care."
+        ],
+        [
+          "Give him the generic office number again and suggest another message.",
+          "Repeating an unsuccessful route leaves him chasing an answer alone."
+        ],
+        [
+          "Tell him he must complete every internal stage before contacting the Care Inspectorate.",
+          "That creates an incorrect barrier to raising a care concern externally."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Following up on silence is part of responding to concerns.",
+      "steps": [
+        "Escalate the overdue response, agree a named contact and offer accessible information on independent advocacy and the Care Inspectorate.",
+        "Record earlier contact dates, impact, current action and promised update."
+      ],
+      "prompt": "How do we make sure a complaint remains visible across shift changes?"
+    },
+    {
+      "id": 93,
+      "title": "A sign of pain",
+      "story": "Lily signs that a worker pulled her hair while helping her dress. The colleague interpreting is the person she points to. Lily looks towards the door when asked to repeat it.",
+      "cat": 6,
+      "position": 7,
+      "choices": [
+        [
+          "Arrange safe independent communication support and act promptly on the possible harm.",
+          "Lily needs a way to express herself without relying on the person involved."
+        ],
+        [
+          "Wait for the monthly visit from the signing specialist she likes.",
+          "Familiar support matters but the safety concern cannot wait."
+        ],
+        [
+          "Ask the named worker to write up what Lily meant and close the matter.",
+          "A conflict of interest may silence a disclosure and leave harm unchecked."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "An accessible complaints route must be independent of anyone implicated.",
+      "steps": [
+        "Check pain and safety now, avoid leading questions and follow adult protection and complaints procedures.",
+        "Record observed signs, who interpreted what, safety steps and referrals."
+      ],
+      "prompt": "Who can help us communicate independently at short notice?"
+    },
+    {
+      "id": 94,
+      "title": "The anonymous note",
+      "story": "A note under the office door says night staff leave call bells out of reach. It names no one and gives no date. One worker thinks it’s a prank because the handwriting looks familiar.",
+      "cat": 6,
+      "position": 8,
+      "choices": [
+        [
+          "Check access to call systems immediately and pass the concern through the proper routes.",
+          "An anonymous report can identify a current risk even without a named complainant."
+        ],
+        [
+          "Pin up a general reminder and watch for another note.",
+          "A reminder does not establish whether anyone can call for help tonight."
+        ],
+        [
+          "Compare handwriting with residents’ files to identify the writer.",
+          "Searching confidential records could breach privacy and discourage reporting."
+        ]
+      ],
+      "principle": "Wellbeing",
+      "why": "Concerns about access to help warrant a timely safety check.",
+      "steps": [
+        "Test arrangements with residents, address any failures and escalate possible neglect under protection procedures.",
+        "Log the wording, time received, checks completed and issues found without guessing authorship."
+      ],
+      "prompt": "How can we show residents we acted while protecting anonymity?"
+    },
+    {
+      "id": 95,
+      "title": "A repair or a care complaint?",
+      "story": "Water is coming through Norrie’s ceiling again. He says staff keep telling him to call repairs, but his plan includes support with phone calls. He wants to complain about both services.",
+      "cat": 6,
+      "position": 9,
+      "choices": [
+        [
+          "Check immediate hazards and help him pursue the repair and the missed support separately.",
+          "Two organisations may need to act and he should not have to navigate that alone."
+        ],
+        [
+          "Send the whole complaint to the landlord because the leak started there.",
+          "Housing can address the leak but may miss the care service’s responsibility."
+        ],
+        [
+          "Stand under the wet light fitting to film the leak for evidence.",
+          "Water near electrics may pose a serious danger."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "Coordinated support helps prevent gaps between housing and care services.",
+      "steps": [
+        "Keep clear of electrical hazards, seek emergency help if needed and support urgent repairs and a care complaint with consent.",
+        "Record visible damage from safety, support promised, reference numbers and follow-up dates."
+      ],
+      "prompt": "How do we keep ownership clear when a concern crosses services?"
+    },
+    {
+      "id": 96,
+      "title": "The worker is in the room",
+      "story": "At review, Joseph says everything is fine while his regular worker sits beside him. As you leave, he asks quietly whether someone else could help with washing. He won’t say why in the hall.",
+      "cat": 6,
+      "position": 10,
+      "choices": [
+        [
+          "Arrange a safe private conversation and check what he wants before the next visit.",
+          "Privacy makes it easier to raise a concern and plan intimate care."
+        ],
+        [
+          "Send a satisfaction questionnaire for him to complete later.",
+          "A questionnaire may miss a time-sensitive concern about the next wash."
+        ],
+        [
+          "Ask the worker to find out what Joseph dislikes about their technique.",
+          "That could increase pressure if Joseph feels unsafe with the worker."
+        ]
+      ],
+      "principle": "Dignity & Respect",
+      "why": "People need privacy and choice around intimate support.",
+      "steps": [
+        "Check immediate safety, discuss alternative staffing with the lead and follow protection procedures if harm is suspected.",
+        "Record Joseph’s request, agreed contact method and arrangements without guessing his reasons."
+      ],
+      "prompt": "How can we routinely offer time alone during reviews?"
+    },
+    {
+      "id": 97,
+      "title": "A bill for a cancelled visit",
+      "story": "Norma receives a charge for a visit she says staff cancelled. Your app shows “declined by tenant”. She worries paying it will leave no money for groceries and asks you to erase the entry.",
+      "cat": 6,
+      "position": 11,
+      "choices": [
+        [
+          "Acknowledge the discrepancy, check food needs and help request a billing and record review.",
+          "You address the immediate impact while preserving evidence for a fair review."
+        ],
+        [
+          "Recommend paying now because corrections usually appear next month.",
+          "This assumes an outcome and could leave her without essentials."
+        ],
+        [
+          "Change the entry yourself to “staff cancelled” without checking records.",
+          "Unverified editing could compromise the investigation and audit trail."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "An administrative dispute can have an immediate effect on daily living.",
+      "steps": [
+        "Help contact the billing team and care lead, ask about disputed payment options and agree a response date.",
+        "Record her account, the existing entry, immediate support and review request."
+      ],
+      "prompt": "Which records would help establish what happened without assigning blame?"
+    },
+    {
+      "id": 98,
+      "title": "A meeting without a ramp",
+      "story": "The complaints meeting is booked upstairs in a building with a broken lift. Fraser uses a wheelchair and says he cannot talk openly by video from his shared flat. The manager has limited availability.",
+      "cat": 6,
+      "position": 12,
+      "choices": [
+        [
+          "Ask Fraser which accessible private venue would work and arrange a timely alternative.",
+          "A meaningful opportunity to be heard depends on privacy and access."
+        ],
+        [
+          "Offer a phone call from his flat instead of video.",
+          "Changing the technology does not solve the lack of privacy."
+        ],
+        [
+          "Ask a flatmate to attend and speak for him without discussing it first.",
+          "This removes his voice and discloses a complaint to someone he hasn’t chosen."
+        ]
+      ],
+      "principle": "Be Included",
+      "why": "Accessible arrangements let Fraser participate directly in resolving his concern.",
+      "steps": [
+        "Confirm access before rebooking, offer an advocate of his choice and protect response deadlines.",
+        "Record barriers identified, agreed adjustments and the confirmed meeting details."
+      ],
+      "prompt": "What accessibility checks should happen before we send an invitation?"
+    },
+    {
+      "id": 99,
+      "title": "After the apology",
+      "story": "Staff apologised to Mary for rushed breakfasts and promised a later call. A week on, the old rota is still running. She says she is tired of telling the same story to different people.",
+      "cat": 6,
+      "position": 13,
+      "choices": [
+        [
+          "Ask what is still happening and take responsibility for getting the agreed change checked.",
+          "A brief update can establish the gap without making Mary restart her complaint."
+        ],
+        [
+          "Offer a fresh apology and promise to stay longer on your own shifts.",
+          "Kindness today does not address the recurring rota problem."
+        ],
+        [
+          "Close the concern because a written apology has already been issued.",
+          "Closing without checking the remedy can hide continuing unmet needs."
+        ]
+      ],
+      "principle": "Responsive Care & Support",
+      "why": "A response is useful when agreed changes reach everyday care.",
+      "steps": [
+        "Check today’s meal support, escalate the unfulfilled action and agree who will confirm the change with Mary.",
+        "Record agreed and actual visit times, impact, named owner and review date."
+      ],
+      "prompt": "How do we check that complaint outcomes have reached the rota?"
+    }
+  ]
+}
